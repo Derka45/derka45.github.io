@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#123a70">
+<title>SAFI-LINK – Devis et factures</title>
+<style>
+:root{--navy:#123a70;--blue:#2563eb;--ink:#172033;--mut:#5b6475;--line:#dce5f1;--bg:#f3f6fb}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.45}
+header{background:var(--navy);color:#fff;padding:10px 14px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:1.1rem}header small{font-weight:500;opacity:.8}
+nav{display:flex;gap:8px;margin-top:8px}nav button{flex:1;border:0;border-radius:10px;padding:9px 6px;font:inherit;font-weight:700;background:rgba(255,255,255,.14);color:#fff}
+nav #nw{background:var(--blue)}
+main{max-width:760px;margin:0 auto;padding:12px 12px 90px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:1.05rem;margin:0 0 10px;color:var(--navy)}
+label{display:block;font-size:.8rem;font-weight:700;margin:10px 0 3px;color:#344056}
+input,select,textarea{width:100%;border:1px solid #cfd9e8;border-radius:10px;padding:11px;font:inherit;background:#fff}
+textarea{min-height:80px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-weight:700;background:#e8eefb;color:var(--navy)}
+.p{background:var(--blue);color:#fff}.g{background:#16a34a;color:#fff}.r{background:#fee2e2;color:#b91c1c}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.bar .btn{flex:1 1 130px}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.sum div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.sum b{display:block;font-size:1.25rem;color:var(--navy)}.sum span{font-size:.78rem;color:var(--mut)}
+.it{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer}
+.it b{display:block}.it small{color:var(--mut)}
+.bd{font-size:.72rem;font-weight:800;border-radius:99px;padding:3px 9px;background:#e8eefb;color:var(--navy);white-space:nowrap}
+.bd.ok{background:#dcfce7;color:#15803d}.bd.due{background:#fef3c7;color:#92400e}.bd.no{background:#fee2e2;color:#b91c1c}
+.ln{display:grid;grid-template-columns:1fr 54px 78px 34px;gap:6px;margin-bottom:6px}.ln input{padding:9px 6px}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ch button{border:1px solid #cfd9e8;background:#fff;border-radius:99px;padding:6px 11px;font:inherit;font-size:.8rem}
+.tt{text-align:right;font-weight:700;margin-top:8px}
+.paper{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px 18px;font-size:.92rem}
+.paper h3{margin:0;font-size:1.5rem;color:var(--navy)}.paper table{width:100%;border-collapse:collapse;margin:14px 0}
+.paper th{text-align:left;font-size:.75rem;color:var(--mut);border-bottom:2px solid var(--navy);padding:6px 4px}
+.paper td{border-bottom:1px solid var(--line);padding:8px 4px;vertical-align:top}.paper .n{text-align:right;white-space:nowrap}
+.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.mu{color:var(--mut);font-size:.82rem}
+.logo{display:flex;align-items:center;gap:10px;margin-bottom:6px}.logo b{font-family:Helvetica,Arial,sans-serif;font-size:1.7rem;letter-spacing:-.02em;color:var(--navy)}
+.logo i{font-style:normal;font-family:Helvetica,Arial,sans-serif;background:var(--blue);color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.16em;border-radius:99px;padding:5px 12px}
+.tots{margin-left:auto;width:min(280px,100%)}.tots div{display:flex;justify-content:space-between;padding:3px 0}.tots .T{font-weight:800;font-size:1.1rem;border-top:2px solid var(--navy);margin-top:4px;padding-top:6px}
+.stamp{display:inline-block;border:3px solid #16a34a;color:#16a34a;font-weight:900;padding:2px 12px;border-radius:6px;transform:rotate(-4deg);margin-top:8px}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}.sig div{border-top:1px solid #000;padding-top:4px;font-size:.78rem}
+.note{font-size:.8rem;color:var(--mut)}
+#login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(160deg,#0b2852,#123a70 55%,#1d5bb6)}
+#login[hidden]{display:none}#login .card{width:min(380px,100%);margin:0;padding:22px}#login h2{font-size:1.4rem;margin-bottom:2px}
+#login .er{color:#b91c1c;font-size:.85rem;min-height:1.2em;margin-top:8px;font-weight:700}
+@media print{header,.noprint,nav{display:none!important}body{background:#fff}main{padding:0;max-width:none}.paper{border:0;padding:0}}
+</style>
+</head>
+<body>
+<section id="login" hidden><div class="card"><h2>SAFI-LINK</h2><p class="note" style="margin:0 0 6px">Accès privé · devis et factures</p>
+ <label>Courriel</label><input id="l-em" type="email" autocomplete="username">
+ <label>Mot de passe</label><input id="l-pw" type="password" autocomplete="current-password">
+ <button class="btn p" id="lgn" style="width:100%;margin-top:14px">Se connecter</button><div class="er" id="l-er"></div></div></section>
+<header class="noprint"><h1>SAFI-LINK <small>Devis et factures</small></h1>
+<nav><button data-v="list">Documents</button><button id="nw">+ Nouveau</button><button data-v="set">Réglages</button></nav></header>
+<main>
+<section id="v-list">
+ <div class="sum"><div><b id="s1">0,00 $</b><span>À encaisser</span></div><div><b id="s2">0,00 $</b><span>Encaissé ce mois-ci</span></div></div>
+ <p class="note" id="sst" style="cursor:pointer;margin:0 0 10px"></p>
+ <select id="flt"><option value="all">Tous les documents</option><option value="D">Devis</option><option value="F">Factures</option><option value="due">Factures à payer</option></select>
+ <div id="lst" style="margin-top:10px"></div>
+ </section>
+
+<section id="v-edit" hidden>
+ <div class="card"><h2 id="et">Nouveau document</h2>
+ <details><summary class="btn" style="display:block">📋 Coller une demande reçue du site</summary>
+  <textarea id="paste" placeholder="Collez ici le message « Bonjour SAFI-LINK… » ou « Hello SAFI-LINK… »"></textarea>
+  <button class="btn p" id="pbtn" type="button" style="margin-top:8px">Remplir le formulaire</button></details>
+ <div class="row"><div><label>Type</label><select id="ty"><option value="D">Devis</option><option value="F">Facture</option></select></div>
+ <div><label>Langue du document</label><select id="lg"><option value="fr">Français</option><option value="en">English</option></select></div></div>
+ <div class="row"><div><label>Date</label><input id="dt" type="date"></div><div><label>Date du service</label><input id="sd" type="date"></div></div>
+ <label>Nom du client *</label><input id="cn" autocomplete="off">
+ <div class="row"><div><label>Téléphone</label><input id="ct" type="tel"></div><div><label>Courriel</label><input id="ce" type="email"></div></div>
+ <label>Adresse(s)</label><input id="ca" placeholder="Départ → Arrivée, ou adresse des travaux">
+ <label>Service</label><select id="sv"><option value="Déménagement">Déménagement</option><option value="Peinture et retouches">Peinture et retouches</option><option value="Nettoyage">Nettoyage</option></select></div>
+ <div class="card"><h2>Lignes</h2><div id="lines"></div><div class="ch" id="pre"></div>
+ <label>Taxes</label><select id="tx"><option value="none">Aucune taxe</option><option value="on">Ontario – TVH</option><option value="qc">Québec – TPS + TVQ</option></select>
+ <div class="tt" id="tt"></div></div>
+ <div class="card"><label>Notes (visibles sur le document)</label><textarea id="nt"></textarea></div>
+ <div class="bar"><button class="btn p" id="sv1">Enregistrer</button><button class="btn" id="cx">Annuler</button></div>
+</section>
+
+<section id="v-view" hidden>
+ <div class="bar noprint" id="vb"></div>
+ <div class="paper" id="doc"></div>
+ <p class="note noprint">« Imprimer / PDF » → choisissez « Enregistrer au format PDF », puis joignez le fichier à votre texto ou courriel.</p>
+</section>
+
+<section id="v-set" hidden>
+ <div class="card"><h2>Base de données privée</h2>
+ <p class="note">Vos documents sont enregistrés automatiquement dans votre base de données, protégée par votre courriel et votre mot de passe. Ils sont disponibles sur tous vos appareils.</p>
+ <p class="note" id="y-st"></p><p class="note" id="y-who"></p>
+ <div class="bar"><button class="btn p" id="y-go">Synchroniser maintenant</button><button class="btn r" id="y-out">Se déconnecter</button></div>
+ <button class="btn" id="y-diag-btn" style="width:100%">Tester la connexion</button><pre class="note" id="y-diag" style="white-space:pre-wrap"></pre></div>
+ <div class="card"><h2>Mon entreprise</h2>
+ <label>Nom</label><input id="s-name"><label>Adresse (facultatif)</label><input id="s-addr">
+ <div class="row"><div><label>Courriel</label><input id="s-email"></div><div><label>Téléphone</label><input id="s-tel"></div></div>
+ <div class="row"><div><label>N° TPS/TVH</label><input id="s-tps"></div><div><label>N° TVQ</label><input id="s-tvq"></div></div>
+ <p class="note">N'affichez vos numéros de taxes et ne facturez les taxes que si vous êtes inscrit.</p></div>
+ <div class="card"><h2>Tarifs par défaut</h2>
+ <div class="row"><div><label>Main-d'œuvre $/h (2 déménageurs)</label><input id="s-rate" inputmode="decimal"></div><div><label>Camion forfait $</label><input id="s-truck" inputmode="decimal"></div></div>
+ <div class="row"><div><label>Heures minimum</label><input id="s-minh" inputmode="decimal"></div><div><label>Objet très lourd $</label><input id="s-heavy" inputmode="decimal"></div></div>
+ <label>Taxes par défaut</label><select id="s-tax"><option value="none">Aucune taxe</option><option value="on">Ontario – TVH</option><option value="qc">Québec – TPS + TVQ</option></select>
+ <div class="row"><div><label>TVH %</label><input id="s-hst" inputmode="decimal"></div><div><label>TPS %</label><input id="s-gst" inputmode="decimal"></div></div>
+ <label>TVQ %</label><input id="s-qst" inputmode="decimal">
+ <label>Conditions (français)</label><textarea id="s-terms"></textarea>
+ <label>Terms (English)</label><textarea id="s-termsEn"></textarea></div>
+ <div class="card"><h2>Copie de sauvegarde (facultatif)</h2><div class="bar"><button class="btn" id="ex">Exporter</button><button class="btn" id="im">Importer</button></div><input type="file" id="fi" accept=".json" hidden></div>
+ <div class="bar"><button class="btn p" id="ss">Enregistrer les réglages</button></div>
+</section>
+</main>
+<script>
+/* ===== BASE DE DONNÉES (Supabase) : collez ici l'adresse du projet et la clé PUBLIQUE « anon ». Jamais la clé « service_role ». ===== */
+var SUPA={url:"https://rdkueulyrtdfxgzsjysc.supabase.co",key:"sb_publishable_PLiaX_VjMYEx8v9BJbt8ig_jhjcj7ae"};
+var $=function(i){return document.getElementById(i)},KEY="safilink_app_v1",DB,AU=null,cur=null,viewId=null,tmr=null,syncing=false;
+var DEF={co:{name:"SAFI-LINK",addr:"",email:"contact@safi-link.ca",tel:"613-859-3343",tps:"",tvq:""},rate:139,truck:180,minh:3,heavy:80,tax:"none",hst:13,gst:5,qst:9.975,updatedAt:0,
+ terms:"Paiement exigible sur place, à la fin du service, après vérification. Aucun acompte. Le prix final ne dépasse pas l’estimation de plus de 10 % sans votre accord écrit.",
+ termsEn:"Payment is due on site, immediately at the end of the service, after your inspection. No deposit. The final price will not exceed the estimate by more than 10% without your written agreement."};
+function load(){try{DB=JSON.parse(localStorage.getItem(KEY))}catch(e){DB=null}
+ if(!DB||!DB.s)DB={s:{},docs:[]};DB.s=Object.assign({},DEF,DB.s);DB.s.co=Object.assign({},DEF.co,DB.s.co);DB.docs=DB.docs||[];DB.sync=Object.assign({url:"",token:"",last:0},DB.sync)}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){alert("Impossible d’enregistrer sur cet appareil.")}}
+function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function m(n,l){return (Math.round(n*100)/100).toLocaleString(l==="en"?"en-CA":"fr-CA",{style:"currency",currency:"CAD"})}
+function num(x){return parseFloat(String(x).replace(",","."))||0}
+function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function live(){return DB.docs.filter(function(d){return !d.del})}
+function tot(d){var sub=0,s=DB.s,tx=[];d.lines.forEach(function(l){sub+=num(l.q)*num(l.p)});sub=Math.round(sub*100)/100;
+ if(d.tax==="on")tx.push(["TVH",sub*num(s.hst)/100,s.hst]);
+ if(d.tax==="qc"){tx.push(["TPS",sub*num(s.gst)/100,s.gst]);tx.push(["TVQ",sub*num(s.qst)/100,s.qst])}
+ var t=sub;tx.forEach(function(x){x[1]=Math.round(x[1]*100)/100;t+=x[1]});return{sub:sub,tx:tx,total:Math.round(t*100)/100}}
+function show(v){["list","edit","view","set"].forEach(function(x){$("v-"+x).hidden=x!==v});window.scrollTo(0,0)}
+function nextNum(t){var p=(t==="D"?"D-":"F-")+new Date().getFullYear()+"-",mx=0;DB.docs.forEach(function(d){if(d.num&&d.num.indexOf(p)===0)mx=Math.max(mx,parseInt(d.num.slice(p.length),10)||0)});return p+String(mx+1).padStart(3,"0")}
+function touch(d){d.updatedAt=Date.now();d.total=tot(d).total}
+function badge(d){if(d.type==="F")return d.status==="payée"?'<span class="bd ok">Payée</span>':'<span class="bd due">À payer</span>';
+ return '<span class="bd'+(d.status==="refusé"?" no":d.status==="accepté"?" ok":"")+'">'+esc(d.status)+'</span>'}
+/* ---------- connexion et base de données ---------- */
+function authLoad(){try{AU=JSON.parse(localStorage.getItem(KEY+"_au"))}catch(e){AU=null}}
+function H(t){var h={"apikey":SUPA.key,"Content-Type":"application/json"};if(t)h["Authorization"]="Bearer "+t;else if(/^eyJ/.test(SUPA.key))h["Authorization"]="Bearer "+SUPA.key;return h}
+function jr(r){return r.text().then(function(x){var b=null;try{b=x?JSON.parse(x):null}catch(e){}if(!r.ok)throw new Error((b&&(b.error_description||b.msg||b.message||b.error))||("HTTP "+r.status));return b})}
+function setSess(r){if(!r||!r.access_token)throw new Error("Connexion refusée");AU={access:r.access_token,refresh:r.refresh_token,exp:Date.now()+((r.expires_in||3600)-60)*1000,email:(r.user&&r.user.email)||""};try{localStorage.setItem(KEY+"_au",JSON.stringify(AU))}catch(e){}}
+function signIn(e,p){return fetch(SUPA.url+"/auth/v1/token?grant_type=password",{method:"POST",headers:H(),body:JSON.stringify({email:e,password:p})}).then(jr).then(setSess)}
+function tok(){if(!AU)return Promise.reject(new Error("Non connecté"));if(Date.now()<AU.exp)return Promise.resolve(AU.access);
+ return fetch(SUPA.url+"/auth/v1/token?grant_type=refresh_token",{method:"POST",headers:H(),body:JSON.stringify({refresh_token:AU.refresh})}).then(jr).then(function(r){var em=AU.email;setSess(r);if(!AU.email)AU.email=em;return AU.access})}
+function api(path,opt){return tok().then(function(t){opt=opt||{};opt.headers=Object.assign(H(t),opt.headers||{});return fetch(SUPA.url+"/rest/v1/"+path,opt)}).then(jr)}
+function gate(on){$("login").hidden=!on;document.querySelector("header").hidden=on;document.querySelector("main").hidden=on}
+function setStat(t){$("sst").textContent=t;$("y-st").textContent=t;$("y-who").textContent=AU&&AU.email?"Connecté : "+AU.email:""}
+function sSettings(){var s=DB.s;return{co:s.co,rate:s.rate,truck:s.truck,minh:s.minh,heavy:s.heavy,tax:s.tax,hst:s.hst,gst:s.gst,qst:s.qst,terms:s.terms,termsEn:s.termsEn,updatedAt:s.updatedAt||0}}
+function push(){clearTimeout(tmr);tmr=setTimeout(function(){syncNow(true)},800)}
+var UP={headers:{Prefer:"resolution=merge-duplicates,return=minimal"}};
+function syncNow(quiet){
+ if(!SUPA.url||!SUPA.key){setStat("Base de données non configurée : les données restent sur ce téléphone seulement.");return Promise.resolve()}
+ if(!AU){gate(true);return Promise.resolve()}
+ if(syncing){push();return Promise.resolve()}syncing=true;setStat("Synchronisation…");var t0=Date.now();
+ return api("documents?select=id,updated,data&limit=10000").then(function(rows){
+  var srv={};rows.forEach(function(r){srv[r.id]=r.updated;var d=r.data;d.updatedAt=r.updated;var i=DB.docs.findIndex(function(x){return x.id===r.id});if(i<0)DB.docs.push(d);else if(r.updated>(DB.docs[i].updatedAt||0))DB.docs[i]=d});
+  var up=DB.docs.filter(function(d){return srv[d.id]===undefined||(d.updatedAt||0)>srv[d.id]}).map(function(d){return{id:d.id,updated:d.updatedAt||Date.now(),data:d,num:d.num||null,type:d.type||null,date:d.date||null,client:(d.cl&&d.cl.name)||null,service:d.sv||null,total:d.total||0,status:d.status||null,deleted:!!d.del}});
+  return up.length?api("documents?on_conflict=id",Object.assign({method:"POST",body:JSON.stringify(up)},UP)):null})
+ .then(function(){return api("settings?select=data,updated&key=eq.main")}).then(function(rs){var r=rs&&rs[0];
+  if(r&&(r.updated||0)>(DB.s.updatedAt||0)){var co=r.data.co;Object.assign(DB.s,r.data);DB.s.co=Object.assign({},DEF.co,co);DB.s.updatedAt=r.updated}
+  else if(!r||(DB.s.updatedAt||0)>(r.updated||0))return api("settings?on_conflict=key",Object.assign({method:"POST",body:JSON.stringify([{key:"main",updated:DB.s.updatedAt||Date.now(),data:sSettings()}])},UP))})
+ .then(function(){DB.sync.last=t0;save();list();var d=new Date();setStat("✓ Synchronisé à "+d.getHours()+":"+String(d.getMinutes()).padStart(2,"0")+" · "+live().length+" documents")})
+ .catch(function(e){var m=String(e.message||e);if(/refresh|Invalid Refresh|JWT|Non connecté|invalid_grant/i.test(m)){AU=null;try{localStorage.removeItem(KEY+"_au")}catch(x){}gate(true);return}
+  setStat("⚠ Pas de synchronisation ("+m+"). Vos données restent sur ce téléphone et seront envoyées plus tard.")})
+ .then(function(){syncing=false})}
+$("sst").onclick=function(){syncNow(false)};window.addEventListener("online",function(){syncNow(true)});
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&AU)syncNow(true)});
+$("y-go").onclick=function(){syncNow(false)};
+$("y-diag-btn").onclick=function(){var o=[],out=$("y-diag");function L(t){o.push(t);out.textContent=o.join("\n")}out.textContent="Test en cours…";
+ L("1. Adresse : "+SUPA.url);
+ fetch(SUPA.url+"/auth/v1/health",{headers:{apikey:SUPA.key}}).then(function(r){L("2. Serveur : "+(r.ok?"OK":"erreur "+r.status))}).catch(function(e){L("2. Serveur injoignable : "+e.message)})
+ .then(function(){L("3. Session : "+(AU?"connecté ("+AU.email+")":"non connecté"));return tok()})
+ .then(function(){L("4. Jeton : OK");return api("documents?select=id&limit=1")})
+ .then(function(r){L("5. Lecture de la table : OK");return api("documents?on_conflict=id",Object.assign({method:"POST",body:JSON.stringify([{id:"diag-test",updated:Date.now(),data:{diag:true},deleted:true}])},UP))})
+ .then(function(){L("6. Écriture : OK");return api("documents?id=eq.diag-test",{method:"DELETE"})})
+ .then(function(){L("7. Nettoyage : OK. Tout fonctionne.")})
+ .catch(function(e){L("✖ Problème : "+e.message)})};
+$("y-out").onclick=function(){var pend=DB.docs.some(function(d){return (d.updatedAt||0)>(DB.sync.last||0)});
+ if(confirm((pend?"Des changements ne sont pas encore envoyés. ":"")+"Se déconnecter efface les données de ce téléphone (elles restent dans votre base de données). Continuer ?")){try{localStorage.removeItem(KEY);localStorage.removeItem(KEY+"_au")}catch(e){}location.reload()}};
+function doLogin(){var e=$("l-em").value.trim(),p=$("l-pw").value;$("l-er").textContent="";
+ signIn(e,p).then(function(){$("l-pw").value="";gate(false);list();show("list");syncNow(true)}).catch(function(x){$("l-er").textContent="Connexion refusée : "+x.message})}
+$("lgn").onclick=doLogin;$("l-pw").onkeydown=function(e){if(e.key==="Enter")doLogin()};
+/* ---------- liste ---------- */
+function list(){var f=$("flt").value,due=0,mo=0,ym=today().slice(0,7);
+ live().forEach(function(d){if(d.type==="F"){var t=tot(d).total;if(d.status!=="payée")due+=t;else if((d.paidOn||"").slice(0,7)===ym)mo+=t}});
+ $("s1").textContent=m(due);$("s2").textContent=m(mo);
+ var a=live().sort(function(x,y){return (y.date+y.num)>(x.date+x.num)?1:-1}).filter(function(d){return f==="all"||f===d.type||(f==="due"&&d.type==="F"&&d.status!=="payée")});
+ $("lst").innerHTML=a.length?a.map(function(d){return '<div class="it" data-id="'+d.id+'"><div><b>'+esc(d.num)+' · '+esc(d.cl.name)+'</b><small>'+esc(d.sv)+' · '+esc(d.date)+(d.lang==="en"?" · EN":"")+'</small></div><div style="text-align:right"><b>'+m(tot(d).total)+'</b>'+badge(d)+'</div></div>'}).join(""):'<p class="note">Aucun document pour l’instant. Touchez « + Nouveau ».</p>'}
+$("lst").onclick=function(e){var it=e.target.closest(".it");if(it)open(it.getAttribute("data-id"))};
+$("flt").onchange=list;
+/* ---------- langues ---------- */
+var PRE=function(){var s=DB.s;return [["Main-d’œuvre – 2 déménageurs (heures)","Labour – 2 movers (hours)",s.minh,s.rate],["Camion – forfait (rayon 50 km)","Truck – flat fee (50 km radius)",1,s.truck],["Emballage et protection","Packing and protection",1,0],["Objets très lourds","Very heavy items",1,s.heavy],["Peinture et retouches – forfait","Painting and touch-ups – flat fee",1,0],["Nettoyage – forfait","Cleaning – flat fee",1,0],["Autre ligne","Other item",1,0]]};
+var I={fr:{D:"DEVIS",F:"FACTURE",date:"Date : ",from:"Selon le devis ",cl:"Client",sv:"Service : ",desc:"Description",q:"Qté",p:"Prix",tot:"Total",sub:"Sous-total",pay:"À payer sur place à la fin du service.",paid:"PAYÉE",max:"Prix maximal sans accord écrit : ",plus:" (estimation + 10 %). Devis valide 30 jours.",thx:"Merci de votre confiance !",sig:"Client (nom et signature)",sig2:"SAFI-LINK (signature)",nt:"TPS/TVH : ",nq:"TVQ : ",pct:" %",Tx:{TVH:"TVH",TPS:"TPS",TVQ:"TVQ"},Sv:{"Déménagement":"Déménagement","Peinture et retouches":"Peinture et retouches","Nettoyage":"Nettoyage"},dd:"Détails de la demande : ",inc:" (taxes incluses)",v:"Valide 30 jours. Paiement sur place à la fin du service.",subj:{D:"Devis ",F:"Facture "},thx2:"Merci !",on:" le "},
+ en:{D:"QUOTE",F:"INVOICE",date:"Date: ",from:"Based on quote ",cl:"Client",sv:"Service: ",desc:"Description",q:"Qty",p:"Price",tot:"Total",sub:"Subtotal",pay:"Payable on site at the end of the service.",paid:"PAID",max:"Maximum price without written agreement: ",plus:" (estimate + 10%). Quote valid for 30 days.",thx:"Thank you for your business!",sig:"Client (name and signature)",sig2:"SAFI-LINK (signature)",nt:"GST/HST: ",nq:"QST: ",pct:"%",Tx:{TVH:"HST",TPS:"GST",TVQ:"QST"},Sv:{"Déménagement":"Moving","Peinture et retouches":"Painting and touch-ups","Nettoyage":"Cleaning"},dd:"Request details: ",inc:" (taxes included)",v:"Valid for 30 days. Payment on site at the end of the service.",subj:{D:"Quote ",F:"Invoice "},thx2:"Thank you!",on:" on "}};
+/* ---------- édition ---------- */
+function fresh(){return{id:String(Date.now()),type:"D",num:"",date:today(),status:"brouillon",lang:"fr",cl:{name:"",tel:"",email:"",addr:""},sv:"Déménagement",svDate:"",lines:[],tax:DB.s.tax,notes:""}}
+function chips(){var L=$("lg").value==="en"?1:0;$("pre").innerHTML=PRE().map(function(p,i){return '<button type="button" data-p="'+i+'">+ '+esc(p[L])+'</button>'}).join("")}
+function edit(d){cur=d;$("et").textContent=d.num?("Modifier "+d.num):"Nouveau document";
+ $("ty").value=d.type;$("lg").value=d.lang||"fr";$("dt").value=d.date;$("cn").value=d.cl.name;$("ct").value=d.cl.tel;$("ce").value=d.cl.email;$("ca").value=d.cl.addr;$("sv").value=d.sv;$("sd").value=d.svDate;$("tx").value=d.tax;$("nt").value=d.notes;
+ chips();lines();show("edit")}
+function lines(){$("lines").innerHTML=cur.lines.map(function(l,i){return '<div class="ln"><input data-i="'+i+'" data-k="d" value="'+esc(l.d)+'" placeholder="Description"><input data-i="'+i+'" data-k="q" inputmode="decimal" value="'+esc(l.q)+'"><input data-i="'+i+'" data-k="p" inputmode="decimal" value="'+esc(l.p)+'"><button class="btn r" data-x="'+i+'" type="button">✕</button></div>'}).join("")||'<p class="note">Ajoutez des lignes avec les boutons ci-dessous. Colonnes : description, quantité, prix unitaire.</p>';tt()}
+function tt(){cur.tax=$("tx").value;var t=tot(cur);$("tt").innerHTML="Sous-total "+m(t.sub)+t.tx.map(function(x){return "<br>"+x[0]+" "+x[2]+" % : "+m(x[1])}).join("")+"<br><big>Total "+m(t.total)+"</big>"}
+$("lines").oninput=function(e){var i=e.target.getAttribute("data-i");if(i!==null){cur.lines[+i][e.target.getAttribute("data-k")]=e.target.value;tt()}};
+$("lines").onclick=function(e){var x=e.target.getAttribute("data-x");if(x!==null){cur.lines.splice(+x,1);lines()}};
+$("pre").onclick=function(e){var p=e.target.getAttribute("data-p");if(p!==null){var a=PRE()[+p],L=$("lg").value==="en"?1:0;cur.lines.push({d:a[L],q:a[2],p:a[3]});lines()}};
+$("lg").onchange=function(){var L=this.value==="en"?1:0;cur.lines.forEach(function(l){PRE().forEach(function(p){if(l.d===p[0]||l.d===p[1])l.d=p[L]})});chips();lines()};
+$("tx").onchange=tt;
+$("pbtn").onclick=function(){var t=$("paste").value;
+ function g(k){var r=t.match(new RegExp("^\\s*(?:"+k+")\\s*:\\s*(.*)$","mi"));return r?r[1].trim():""}
+ var n=g("Nom|Name"),tel=g("Téléphone|Phone"),em=g("Courriel|Email"),sv=g("Service"),dep=g("Départ|Pickup"),arr=g("Arrivée|Delivery"),ad=g("Adresse|Address"),dt=g("Date"),lg=g("Langue du client|Client language");
+ var dm=t.match(/(?:Détails|Details)\s*:\s*([\s\S]*?)(?:\n\s*(?:Estimation|Estimate)|\n\s*(?:Langue|Client language)|$)/i);
+ var en=/english|anglais/i.test(lg)||/^\s*Hello SAFI/i.test(t);$("lg").value=en?"en":"fr";cur.lang=en?"en":"fr";
+ if(n)$("cn").value=n;if(tel)$("ct").value=tel;if(em)$("ce").value=em;
+ if(dep||arr)$("ca").value=(dep+(arr?" → "+arr:"")).trim();else if(ad)$("ca").value=ad;
+ if(/d[ée]m[ée]nag|moving/i.test(sv))$("sv").value="Déménagement";else if(/peint|paint/i.test(sv))$("sv").value="Peinture et retouches";else if(/nettoy|clean/i.test(sv))$("sv").value="Nettoyage";
+ if(/^\d{4}-\d{2}-\d{2}$/.test(dt))$("sd").value=dt;
+ if(dm&&dm[1].trim())$("nt").value=I[cur.lang].dd+dm[1].trim();
+ if(!cur.lines.length&&$("sv").value==="Déménagement"){var P=PRE(),L=en?1:0;cur.lines.push({d:P[0][L],q:P[0][2],p:P[0][3]},{d:P[1][L],q:P[1][2],p:P[1][3]})}
+ chips();lines();this.parentNode.removeAttribute("open")};
+$("sv1").onclick=function(){var c=cur;c.type=$("ty").value;c.lang=$("lg").value;c.date=$("dt").value||today();c.cl={name:$("cn").value.trim(),tel:$("ct").value.trim(),email:$("ce").value.trim(),addr:$("ca").value.trim()};
+ c.sv=$("sv").value;c.svDate=$("sd").value;c.tax=$("tx").value;c.notes=$("nt").value.trim();
+ if(!c.cl.name){alert("Le nom du client est obligatoire.");return}
+ var i=DB.docs.findIndex(function(x){return x.id===c.id});
+ if(i>=0&&DB.docs[i].type!==c.type){c.num="";c.status=c.type==="F"?"due":"brouillon"}
+ if(!c.num)c.num=nextNum(c.type);touch(c);if(i>=0)DB.docs[i]=c;else DB.docs.push(c);save();push();open(c.id)};
+$("cx").onclick=function(){cur=null;list();show("list")};
+$("nw").onclick=function(){edit(fresh())};
+/* ---------- vue ---------- */
+function open(id){var d=DB.docs.find(function(x){return x.id===id&&!x.del});if(!d)return;viewId=id;var s=DB.s,co=s.co,t=tot(d),F=d.type==="F",l=d.lang==="en"?"en":"fr",T=I[l];
+ var rows=d.lines.map(function(x){return '<tr><td>'+esc(x.d)+'</td><td class="n">'+esc(x.q)+'</td><td class="n">'+m(num(x.p),l)+'</td><td class="n">'+m(num(x.q)*num(x.p),l)+'</td></tr>'}).join("");
+ var taxn=[co.tps?T.nt+co.tps:"",co.tvq?T.nq+co.tvq:""].filter(Boolean).join(" · ");
+ $("doc").innerHTML='<div class="top"><div><div class="logo"><b>SAFI-LINK</b><i>SERVICES</i></div><div class="mu">'+[co.name!=="SAFI-LINK"?co.name:"",co.addr,co.email,co.tel].filter(Boolean).map(esc).join("<br>")+(taxn?"<br>"+esc(taxn):"")+'</div></div>'+
+ '<div style="text-align:right"><h3>'+(F?T.F:T.D)+'</h3><b>'+esc(d.num)+'</b><div class="mu">'+T.date+esc(d.date)+(d.from?"<br>"+T.from+esc(d.from):"")+'</div></div></div>'+
+ '<div style="margin-top:14px"><b>'+T.cl+'</b><div>'+esc(d.cl.name)+[d.cl.tel,d.cl.email,d.cl.addr].filter(Boolean).map(function(x){return "<br>"+esc(x)}).join("")+'</div></div>'+
+ '<div style="margin-top:10px"><b>'+T.sv+'</b>'+esc(T.Sv[d.sv]||d.sv)+(d.svDate?" · "+esc(d.svDate):"")+'</div>'+
+ '<table><tr><th>'+T.desc+'</th><th class="n">'+T.q+'</th><th class="n">'+T.p+'</th><th class="n">'+T.tot+'</th></tr>'+rows+'</table>'+
+ '<div class="tots"><div><span>'+T.sub+'</span><span>'+m(t.sub,l)+'</span></div>'+t.tx.map(function(x){return '<div><span>'+T.Tx[x[0]]+" "+x[2]+T.pct+'</span><span>'+m(x[1],l)+'</span></div>'}).join("")+'<div class="T"><span>'+T.tot+'</span><span>'+m(t.total,l)+'</span></div></div>'+
+ (F?(d.status==="payée"?'<div class="stamp">'+T.paid+" "+esc(d.paidOn||"")+(d.method?" · "+esc(d.method):"")+'</div>':'<p><b>'+T.pay+'</b></p>'):'<p><b>'+T.max+m(Math.round(t.total*110)/100,l)+'</b>'+T.plus+'</p>')+
+ (d.notes?'<p class="mu" style="white-space:pre-wrap;color:inherit">'+esc(d.notes)+'</p>':"")+'<p class="note">'+esc(l==="en"?s.termsEn:s.terms)+'</p>'+
+ (F?'<p class="note">'+T.thx+'</p>':'<div class="sig"><div>'+T.sig+'</div><div>'+T.sig2+'</div></div>');
+ var b='<button class="btn p" data-a="print">🖨 Imprimer / PDF</button><button class="btn" data-a="sms">💬 Texto</button><button class="btn" data-a="mail">✉ Courriel</button>';
+ if(F)b+=d.status==="payée"?'<button class="btn" data-a="unpay">Annuler le paiement</button>':'<button class="btn g" data-a="pay">✔ Marquer payée</button>';
+ else b+='<button class="btn g" data-a="inv">➜ Convertir en facture</button><select id="stt" style="flex:1 1 130px">'+["brouillon","envoyé","accepté","refusé"].map(function(x){return '<option'+(x===d.status?" selected":"")+'>'+x+'</option>'}).join("")+'</select>';
+ b+='<button class="btn" data-a="edit">✎ Modifier</button><button class="btn" data-a="dup">Dupliquer</button><button class="btn r" data-a="del">Supprimer</button><button class="btn" data-a="back">← Retour</button>';
+ $("vb").innerHTML=b;show("view")}
+function stxt(d){var t=tot(d),l=d.lang==="en"?"en":"fr",T=I[l],F=d.type==="F";return DB.s.co.name+" – "+T.subj[d.type]+d.num+"\n"+T.Sv[d.sv]+(d.svDate?T.on+d.svDate:"")+"\nTotal: "+m(t.total,l)+(t.tx.length?T.inc:"")+"\n"+(F?T.thx2:T.v)}
+$("vb").onclick=function(e){var a=e.target.getAttribute("data-a");if(!a)return;var d=DB.docs.find(function(x){return x.id===viewId});
+ if(a==="print"){var o=document.title;document.title=d.num+" "+d.cl.name;window.print();setTimeout(function(){document.title=o},500)}
+ else if(a==="sms")location.href="sms:"+(d.cl.tel||"").replace(/[^\d+]/g,"")+"?&body="+encodeURIComponent(stxt(d));
+ else if(a==="mail")location.href="mailto:"+(d.cl.email||"")+"?subject="+encodeURIComponent(I[d.lang==="en"?"en":"fr"].subj[d.type]+d.num+" – "+DB.s.co.name)+"&body="+encodeURIComponent(stxt(d));
+ else if(a==="pay"){var mt=prompt("Mode de paiement (Interac, comptant, carte…) :","Interac");if(mt===null)return;d.status="payée";d.paidOn=today();d.method=mt.trim();touch(d);save();push();open(d.id)}
+ else if(a==="unpay"){d.status="due";delete d.paidOn;delete d.method;touch(d);save();push();open(d.id)}
+ else if(a==="inv"){var f=JSON.parse(JSON.stringify(d));f.id=String(Date.now());f.type="F";f.from=d.num;f.num=nextNum("F");f.status="due";f.date=today();d.status="accepté";touch(d);touch(f);DB.docs.push(f);save();push();open(f.id)}
+ else if(a==="edit")edit(JSON.parse(JSON.stringify(d)));
+ else if(a==="dup"){var c=JSON.parse(JSON.stringify(d));c.id=String(Date.now());c.num="";c.date=today();c.status=c.type==="F"?"due":"brouillon";delete c.paidOn;delete c.method;delete c.from;delete c.del;edit(c)}
+ else if(a==="del"){if(confirm("Supprimer "+d.num+" définitivement ?")){d.del=true;touch(d);save();push();list();show("list")}}
+ else if(a==="back"){list();show("list")}};
+$("vb").onchange=function(e){if(e.target.id==="stt"){var d=DB.docs.find(function(x){return x.id===viewId});d.status=e.target.value;touch(d);save();push();open(d.id)}};
+/* ---------- réglages ---------- */
+var SF={"s-name":["co","name"],"s-addr":["co","addr"],"s-email":["co","email"],"s-tel":["co","tel"],"s-tps":["co","tps"],"s-tvq":["co","tvq"],"s-rate":["rate"],"s-truck":["truck"],"s-minh":["minh"],"s-heavy":["heavy"],"s-tax":["tax"],"s-hst":["hst"],"s-gst":["gst"],"s-qst":["qst"],"s-terms":["terms"],"s-termsEn":["termsEn"]};
+function sets(){Object.keys(SF).forEach(function(i){var p=SF[i];$(i).value=p.length===2?DB.s[p[0]][p[1]]:DB.s[p[0]]});setStat($("sst").textContent);show("set")}
+$("ss").onclick=function(){Object.keys(SF).forEach(function(i){var p=SF[i],v=$(i).value;if(p.length===2)DB.s[p[0]][p[1]]=v.trim();else DB.s[p[0]]=(["rate","truck","minh","heavy","hst","gst","qst"].indexOf(p[0])>=0)?num(v):v});
+ DB.s.updatedAt=Date.now();save();push();alert("Réglages enregistrés.");list();show("list")};
+$("ex").onclick=function(){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(DB)],{type:"application/json"}));a.download="safi-link-copie-"+today()+".json";document.body.appendChild(a);a.click();a.remove()};
+$("im").onclick=function(){$("fi").click()};
+$("fi").onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var x=JSON.parse(r.result);if(!x.s||!x.docs)throw 0;if(confirm("Remplacer toutes les données actuelles par cette copie ?")){var sy=DB.sync;DB=x;DB.sync=sy;DB.sync.last=0;DB.docs.forEach(function(d){d.updatedAt=Date.now()});save();load();push();list();show("list")}}catch(e){alert("Fichier invalide.")}};r.readAsText(f)};
+document.querySelectorAll("nav [data-v]").forEach(function(b){b.onclick=function(){var v=b.getAttribute("data-v");if(v==="set")sets();else{list();show("list")}}});
+load();authLoad();if(SUPA.url&&SUPA.key&&!AU){gate(true)}else{list();show("list");syncNow(true)}
+</script>
+</body>
+</html>
