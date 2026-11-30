@@ -138,7 +138,7 @@ function badge(d){if(d.type==="F")return d.status==="payée"?'<span class="bd ok
  return '<span class="bd'+(d.status==="refusé"?" no":d.status==="accepté"?" ok":"")+'">'+esc(d.status)+'</span>'}
 /* ---------- connexion et base de données ---------- */
 function authLoad(){try{AU=JSON.parse(localStorage.getItem(KEY+"_au"))}catch(e){AU=null}}
-function H(t){return{"apikey":SUPA.key,"Authorization":"Bearer "+(t||SUPA.key),"Content-Type":"application/json"}}
+function H(t){var h={"apikey":SUPA.key,"Content-Type":"application/json"};if(t)h["Authorization"]="Bearer "+t;else if(/^eyJ/.test(SUPA.key))h["Authorization"]="Bearer "+SUPA.key;return h}
 function jr(r){return r.text().then(function(x){var b=null;try{b=x?JSON.parse(x):null}catch(e){}if(!r.ok)throw new Error((b&&(b.error_description||b.msg||b.message||b.error))||("HTTP "+r.status));return b})}
 function setSess(r){if(!r||!r.access_token)throw new Error("Connexion refusée");AU={access:r.access_token,refresh:r.refresh_token,exp:Date.now()+((r.expires_in||3600)-60)*1000,email:(r.user&&r.user.email)||""};try{localStorage.setItem(KEY+"_au",JSON.stringify(AU))}catch(e){}}
 function signIn(e,p){return fetch(SUPA.url+"/auth/v1/token?grant_type=password",{method:"POST",headers:H(),body:JSON.stringify({email:e,password:p})}).then(jr).then(setSess)}
