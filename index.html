@@ -22,7 +22,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 16px rg
 .nl{display:flex;align-items:center;gap:20px;font-weight:700;font-size:.93rem}
 .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;cursor:pointer;border-radius:999px;padding:12px 20px;font:inherit;font-weight:800;font-size:.95rem}
 .bp{background:var(--blue);color:#fff}.bl{background:#fff;color:var(--navy)}.bg{background:#16a34a;color:#fff}
-.bo{border:1px solid rgba(255,255,255,.45);color:#fff}
+.bo{border:1px solid rgba(255,255,255,.45);color:#fff;background:transparent}
 .hero{background:linear-gradient(115deg,#0b2852,#123a70 55%,#1d5bb6);color:#fff;padding:64px 0}
 h1{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.05em;margin:0 0 16px}h1 span{color:#93c5fd}
 .hero p{color:#dce9fb;font-size:1.08rem;max-width:620px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -49,7 +49,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #bfdbfe;border-color:v
 .st h3{margin:0 0 4px;font-size:1.05rem}.st p{margin:0;color:var(--muted);font-size:.92rem}
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:800}details p{margin:10px 0 0;color:var(--muted)}
-.ok{margin-top:12px;font-weight:700;color:#15803d;font-size:.92rem}
+.ok{margin-top:12px;font-weight:700;font-size:.95rem;border-radius:10px;padding:0}.ok:empty{display:none}.ok.good,.ok.err,.ok.info{padding:10px 12px}.ok.good{background:#dcfce7;color:#14532d}.ok.err{background:#fee2e2;color:#7f1d1d}.ok.info{background:rgba(255,255,255,.16);color:#fff}
 .note{color:#737e90;font-size:.8rem;margin:10px 0 0}
 footer{background:#0b1e39;color:#d5e1f3;padding:30px 0;font-size:.9rem}
 .fi{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{font-weight:700;margin-right:14px}
@@ -157,7 +157,9 @@ footer{background:#0b1e39;color:#d5e1f3;padding:30px 0;font-size:.9rem}
 /* ===== À MODIFIER PAR VOUS : vos tarifs / Edit your rates here ===== */
 var CFG={
   email:"contact@safi-link.ca", tel:"16138593343",
-  endpoint:"https://formsubmit.co/ajax/contact@safi-link.ca",
+  endpoint:"",                 /* FORMSPREE : collez ici votre adresse, de la forme https://formspree.io/f/xxxxxxxx */
+  db:{url:"",key:""},  /* base de données privée : chaque demande y est aussi enregistrée */
+  gas:"",                     /* ENVOI GOOGLE (recommandé) : adresse du script, se termine par /exec */
   w3key:"",                  /* ENVOI DE SECOURS (facultatif) : clé gratuite de web3forms.com */
   /* SUIVI GOOGLE ADS : collez ici les 2 valeurs données par Google Ads (laissez vide pour désactiver) */
   gads:{id:"AW-18587324062",label:"4DAaCNLkvbwdEJ6dkJ9F"},     /* suivi des demandes Google Ads */
@@ -262,22 +264,30 @@ function track(){if(window.gtag&&CFG.gads.id&&CFG.gads.label)gtag("event","conve
 function setCk(v){try{localStorage.setItem("ck",v)}catch(e){}$("ck").hidden=true;if(v==="y")loadAds()}
 $("ck-y").onclick=function(){setCk("y")};$("ck-n").onclick=function(){setCk("n")};
 if(CFG.gads.id){var c0="";try{c0=localStorage.getItem("ck")||""}catch(e){}if(c0==="y")loadAds();else if(!c0)$("ck").hidden=false}
-function done(x){$("ok").textContent=t(x)}
-function post(url,payload){var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},12000);
- return fetch(url,{method:"POST",signal:ctl?ctl.signal:undefined,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)})
- .then(function(r){clearTimeout(tm);return r.json().catch(function(){return{}}).then(function(d){if(!r.ok||d.success==="false"||d.success===false)throw 0;return d})},function(e){clearTimeout(tm);throw e})}
+function done(x,k,extra){var e=$("ok");e.className="ok "+(k||"info");e.textContent=t(x)+(extra?" ("+extra+")":"")}
+function post(url,payload,hdr){var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},12000);
+ return fetch(url,{method:"POST",signal:ctl?ctl.signal:undefined,headers:Object.assign({"Content-Type":"application/json",Accept:"application/json"},hdr||{}),body:JSON.stringify(payload)})
+ .then(function(r){clearTimeout(tm);return r.text().then(function(x){var d={};try{d=x?JSON.parse(x):{}}catch(e){}if(!r.ok||d.success==="false"||d.success===false)throw new Error("HTTP "+r.status+(d.message?" "+String(d.message).slice(0,80):""));return d})},function(e){clearTimeout(tm);throw new Error(e&&e.name==="AbortError"?"délai dépassé":"réseau")})}
+function dbHdr(){var k=CFG.db.key,h={apikey:k,Prefer:"return=minimal"};if(/^eyJ/.test(k))h.Authorization="Bearer "+k;return h}
+/* Garde la base active : une petite requête par visiteur et par jour (évite la mise en pause du forfait gratuit) */
+(function(){try{var d=new Date().toISOString().slice(0,10);if(CFG.db&&CFG.db.url&&localStorage.getItem("ka")!==d){localStorage.setItem("ka",d);fetch(CFG.db.url+"/rest/v1/rpc/ping",{method:"POST",headers:Object.assign({"Content-Type":"application/json"},dbHdr()),body:"{}"}).catch(function(){})}}catch(e){}})();
+function settle(p,n){return p.then(function(){return{n:n,ok:1}},function(e){return{n:n,ok:0,e:e.message}})}
 $("bf").onclick=function(){
  if(!valid())return;
- if(!CFG.endpoint){$("bm").click();return}
- var b=$("bf");b.disabled=true;b.textContent=t("Envoi en cours…");
- var n=$("name").value.trim(),em=$("email").value.trim(),ph=$("phone").value.trim(),m=msg(),sj=subj();
- post(CFG.endpoint,{_subject:sj,name:n,email:em,phone:ph,message:m,_template:"table",_autoresponse:t("Bonjour, nous avons bien reçu votre demande de soumission. Nous sommes souvent sur le terrain : nous vous répondons par texto ou courriel dès que possible. Pour accélérer, envoyez quelques photos par texto au 613-859-3343. Merci ! SAFI-LINK")})
- .catch(function(){if(!CFG.w3key)throw 0;return post("https://api.web3forms.com/submit",{access_key:CFG.w3key,subject:sj,from_name:n,name:n,email:em,phone:ph,message:m})})
- .then(function(){track();done("✅ Demande envoyée ! Nous vous répondons par texto ou courriel dès que possible.");$("f").reset();fillTypes()},function(){done("L’envoi a échoué. Réessayez ou utilisez courriel ou texto.")})
+ if(!CFG.endpoint&&!CFG.gas&&!(CFG.db&&CFG.db.url)){$("bm").click();return}
+ var b=$("bf");b.disabled=true;b.textContent=t("Envoi en cours…");done("Envoi en cours…","info");
+ var n=$("name").value.trim(),em=$("email").value.trim(),ph=$("phone").value.trim(),m=msg(),sj=subj(),svl=$("sv").options[$("sv").selectedIndex].text,jobs=[];
+ if(CFG.endpoint)jobs.push(settle(post(CFG.endpoint,{_subject:sj,name:n,email:em,phone:ph,service:svl,langue:L,message:m}),"courriel"));
+ if(CFG.gas)jobs.push(settle(post(CFG.gas,{name:n,email:em,phone:ph,service:svl,lang:L,subject:sj,message:m},{"Content-Type":"text/plain;charset=utf-8"}),"google"));
+ if(CFG.db&&CFG.db.url)jobs.push(settle(post(CFG.db.url+"/rest/v1/leads",{name:n,email:em,phone:ph,service:svl,lang:L,message:m},dbHdr()),"base"));
+ Promise.all(jobs).then(function(r){if(r.some(function(x){return x.ok})||!CFG.w3key)return r;
+   return settle(post("https://api.web3forms.com/submit",{access_key:CFG.w3key,subject:sj,from_name:n,name:n,email:em,phone:ph,message:m}),"secours").then(function(x){return r.concat([x])})})
+ .then(function(r){if(r.some(function(x){return x.ok})){track();done("✅ Demande envoyée ! Nous vous répondons par texto ou courriel dès que possible.","good");$("f").reset();fillTypes()}
+   else done("L’envoi a échoué. Réessayez ou utilisez courriel ou texto.","err",r.map(function(x){return x.n+" : "+x.e}).join(" · "))})
  .then(function(){b.disabled=false;b.textContent=t("✅ Envoyer ma demande")});
 };
-$("bm").onclick=function(){if(!valid())return;location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent(subj())+"&body="+encodeURIComponent(msg());done("Votre application de courriel s’ouvre : vérifiez puis envoyez.")};
-$("bs").onclick=function(e){e.preventDefault();if(!valid())return;location.href="sms:+"+CFG.tel+"?&body="+encodeURIComponent(msg());done("Votre application de messages s’ouvre : appuyez sur envoyer.")};
+$("bm").onclick=function(){if(!valid())return;location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent(subj())+"&body="+encodeURIComponent(msg());done("Votre application de courriel s’ouvre : vérifiez puis envoyez.","info")};
+$("bs").onclick=function(e){e.preventDefault();if(!valid())return;location.href="sms:+"+CFG.tel+"?&body="+encodeURIComponent(msg());done("Votre application de messages s’ouvre : appuyez sur envoyer.","info")};
 if("IntersectionObserver" in window){new IntersectionObserver(function(en){$("pb").hidden=!en[0].isIntersecting},{threshold:0.05}).observe($("estimation"))}
 fillTypes();apply();
 /* Liens d'annonces : /#estimation-dem, /#estimation-pei, /#estimation-net présélectionnent le service */
