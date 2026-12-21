@@ -3,730 +3,394 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Déménagement et débarras à Ottawa-Gatineau | SAFI-LINK</title>
-<meta name="description" content="SAFI-LINK : déménagement et débarras (junk removal) à Ottawa et Gatineau. Estimez votre prix en ligne ou appelez-nous au 613-859-3343.">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#123a70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123a70'/%3E%3Ctext x='16' y='22' font-size='15' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ESL%3C/text%3E%3C/svg%3E">
-<link rel="canonical" href="https://www.safi-link.ca/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_CA">
-<meta property="og:site_name" content="SAFI-LINK Services">
-<meta property="og:title" content="Déménagement et débarras à Ottawa-Gatineau | SAFI-LINK">
-<meta property="og:description" content="SAFI-LINK : déménagement et débarras (junk removal) à Ottawa et Gatineau. Estimez votre prix en ligne ou appelez-nous au 613-859-3343.">
-<meta property="og:url" content="https://www.safi-link.ca/">
-<meta property="og:image" content="https://www.safi-link.ca/logo.png">
+<title>SAFI-LINK Services | Déménagement & Débarras — Ottawa–Gatineau</title>
+<meta name="description" content="SAFI-LINK Services : déménagement et débarras (junk removal) à Ottawa-Gatineau. Appelez le 613-859-3343.">
+<meta name="theme-color" content="#0c2a52">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
 <style>
-:root{--navy:#0b1f3a;--blue:#2563eb;--pale:#f4f7fb;--ink:#101c2e;--muted:#64748b;--line:#e4eaf2;--r:18px;--y:#ffc928}
+:root{--navy:#0c2a52;--navy-2:#123f78;--blue:#2563eb;--gold:#ffc928;--ink:#101c2e;--muted:#5b697c;--line:#e3e9f2;--soft:#f6f9fd;--ok:#12845b}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;font-family:'DM Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:#fff;line-height:1.6;letter-spacing:-.012em}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:'DM Sans',system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.c{width:min(1180px,calc(100% - 48px));margin:0 auto}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(226,232,240,.8)}
-.nav{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:22px}
-.brand img{display:block;height:52px;width:auto;max-width:205px;object-fit:contain}
-.nl{display:flex;align-items:center;gap:clamp(10px,1.45vw,22px);font-weight:700;font-size:.88rem;color:#34445b}
-.nl>a:not(.btn){transition:color .2s}
-.nl>a:hover{color:var(--blue)}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;cursor:pointer;border-radius:999px;padding:13px 22px;font:inherit;font-weight:700;font-size:.9rem;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,35,65,.16)}
-.bp{background:linear-gradient(135deg,#3478f6,#1553c7);color:#fff}
+.c{width:min(1160px,calc(100% - 40px));margin:0 auto}
+
+.hdr{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;flex-shrink:0}
+.brand img{display:block;height:42px;width:auto;max-width:170px;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:22px;font-weight:600;font-size:.92rem;color:#334155}
+.nav-links a{position:relative;padding:4px 0;transition:color .18s}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--navy)}
+.nav-links a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--gold)}
+.hdr-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.tel-pill{font-weight:700;font-size:.88rem;color:var(--navy);padding:8px 12px;border-radius:999px;background:#f1f5f9;white-space:nowrap}
+.tel-pill:hover{background:#e2e8f0}
+.lang-btn{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:8px 12px;font:inherit;font-weight:700;font-size:.82rem;cursor:pointer}
+.lang-btn:hover{border-color:var(--navy)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.bp{background:var(--navy);color:#fff}
+.bp:hover{background:#163f75}
+.bg{background:var(--ok);color:#fff}
 .bl{background:#fff;color:var(--navy)}
-.bg{background:#12845b;color:#fff}
-.bo{border:1px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.07)}
+.bo{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.32)}
 .bq{background:#fff;color:var(--navy);border:1px solid #cbd8ec}
-.lg{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:6px;padding:7px 13px;font:inherit;font-weight:700;cursor:pointer}
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 83% 15%,rgba(64,133,234,.34),transparent 34%),linear-gradient(118deg,#07172d 0%,#0b2b53 55%,#123f78 100%);color:#fff;padding:clamp(70px,9vw,118px) 0 88px;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,black,transparent 85%)}
-.hg{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:clamp(32px,6vw,82px)}
-.hero h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(2.8rem,5.8vw,5.25rem);line-height:.99;letter-spacing:-.055em;max-width:720px;margin:0 0 24px;font-weight:800}
-.hero h1 em{font-style:normal;color:#8dbbff}
-.hero p{color:#d2e0f3;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.75;max-width:600px}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .bp{background:#fff;color:#102b50}
-.tick{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:28px;color:#c5d6ed;font-size:.82rem}
-.tick span:before{content:'✓';color:#8fc1ff;font-weight:800;margin-right:8px}
-.tw{background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.055));border:1px solid rgba(255,255,255,.18);border-radius:28px;padding:28px;box-shadow:0 28px 70px rgba(0,0,0,.24);backdrop-filter:blur(10px)}
-.tw svg{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 18px rgba(0,0,0,.18))}
-.tw .cargo{fill:#e9eef5;stroke:var(--navy);stroke-width:4}
+
+.hero{background:linear-gradient(120deg,#07172d 0%,var(--navy) 55%,var(--navy-2) 100%);color:#fff;padding:72px 0}
+.page-head{background:linear-gradient(120deg,#07172d 0%,var(--navy) 55%,var(--navy-2) 100%);color:#fff;padding:54px 0}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.k{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#93c5fd}
+h1{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(2.4rem,5vw,4.3rem);line-height:1.03;letter-spacing:-.04em;margin:14px 0 18px;font-weight:800}
+.page-head h1{font-size:clamp(2rem,4.2vw,3.2rem);margin:10px 0 10px}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p,.page-head p{color:#d5e3f5;font-size:1.06rem;max-width:580px;margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .bp{background:var(--gold);color:var(--navy)}
+.tick{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;color:#c7d8ee;font-size:.86rem}
+.tick span::before{content:"✓";color:var(--gold);font-weight:800;margin-right:7px}
+
+.tw{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.tw svg{width:100%;height:auto;display:block;margin-bottom:12px}
+.tw .cargo{fill:#eef3f9;stroke:var(--navy);stroke-width:4}
 .tw .cab{fill:var(--navy)}
-.tw .wh{fill:#10151c}
-#fill{transform-box:fill-box;transform-origin:right;transition:transform .55s cubic-bezier(.3,1.3,.5,1)}
-#fill rect{fill:var(--y)}
-.tw label{display:block;color:#fff;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.15rem;margin-top:18px}
-.tw input[type=range]{width:100%;accent-color:#9cc5ff;margin:12px 0;height:30px}
-.rl{display:flex;justify-content:space-between;font-size:.8rem;color:#c9d8eb}
-.tl2{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid rgba(255,255,255,.18);padding-top:15px;margin-top:10px}
-.tl2 b{font-family:'Bricolage Grotesque',sans-serif;font-size:2rem;color:#fff}
-.tl2 span{color:#c9d8eb;font-weight:700}
-.tw .note{font-size:.8rem;color:#c0d0e4;margin:5px 0 14px}
+.tw .wh{fill:#101c2e}
+#fill{transform-box:fill-box;transform-origin:right;transition:transform .45s ease}
+#fill rect{fill:var(--gold)}
+.tw label{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.1rem;color:var(--navy)}
+.tw input[type=range]{width:100%;accent-color:var(--navy);margin:10px 0 4px}
+.rl{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.tl2{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.tl2 b{font-family:'Bricolage Grotesque',sans-serif;font-size:2rem;color:var(--navy)}
+.tl2 span{font-weight:700;color:var(--muted)}
+.note{font-size:.82rem;color:var(--muted);margin:8px 0 14px}
 .tw .btn{width:100%}
-.s{padding:clamp(58px,7vw,92px) 0}
-.soft{background:linear-gradient(180deg,#f6f9fd,#fff)}
-.sh{max-width:760px;margin:0 0 38px}
-.k{font-size:.72rem;letter-spacing:.18em;color:#356dc5;text-transform:uppercase;font-weight:700}
-h2{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0 10px;color:#142746}
-h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.025em;margin:8px 0 6px;font-size:1.3rem}
-.sh p{color:var(--muted);font-size:1.03rem;line-height:1.75;margin:0}
-section{scroll-margin-top:80px}
+
+.s{padding:76px 0}
+.soft{background:var(--soft)}
+.sh{max-width:720px;margin-bottom:34px}
+.sh .k{color:var(--blue)}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;letter-spacing:-.03em;margin:8px 0 10px;color:var(--navy)}
+.sh p{color:var(--muted);margin:0;font-size:1.02rem}
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.card,.panel{background:#fff;border:1px solid #e6ecf4;border-radius:20px;box-shadow:0 12px 38px rgba(18,43,75,.055)}
-.card{padding:28px;transition:transform .22s,box-shadow .22s}
-.card:hover{transform:translateY(-4px);box-shadow:0 20px 48px rgba(18,43,75,.1)}
-.card p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.7}
-.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:.9rem;line-height:1.7}
-.pop{border:2px solid var(--blue)}
-.bd{display:inline-block;background:var(--blue);color:#fff;font-size:.76rem;font-weight:700;border-radius:6px;padding:3px 12px;margin-bottom:8px}
-.pr{font-family:'Bricolage Grotesque',sans-serif;font-size:2.1rem;font-weight:800;color:var(--navy);line-height:1.1;margin:6px 0}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.st{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
-.st>b{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#eaf2ff;color:#1d5fc3;font-size:1rem;margin-bottom:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.card h3{font-family:'Bricolage Grotesque',sans-serif;margin:0 0 8px;font-size:1.25rem;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:.9rem;flex:1}
+.card .btn{margin-top:18px;width:100%}
+.pop{border:2px solid var(--navy);background:var(--navy);color:#fff}
+.pop h3,.pop .pr{color:#fff}
+.pop p,.pop li{color:#d3e2f5}
+.bd{display:inline-block;background:var(--gold);color:var(--navy);font-size:.75rem;font-weight:800;border-radius:6px;padding:3px 10px;margin-bottom:10px;align-self:flex-start}
+.pr{font-family:'Bricolage Grotesque',sans-serif;font-size:2rem;font-weight:800;color:var(--navy);margin:6px 0}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.st{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.st b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e8f0fe;color:var(--navy);margin-bottom:10px}
 .st h3{margin:0 0 4px;font-size:1.05rem}
-.st p{margin:0;color:var(--muted);font-size:.92rem}
-.est{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
-.panel{padding:clamp(20px,3vw,34px)}
+.st p{margin:0;color:var(--muted);font-size:.9rem}
+
+.est{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .f{display:flex;flex-direction:column;gap:5px}
 .f.full{grid-column:1/-1}
 .f label{font-weight:700;font-size:.86rem}
-.f input,.f select,.f textarea{width:100%;border:1px solid #d7e0ec;border-radius:12px;padding:13px 14px;font:inherit;background:#fff}
-.f input:focus,.f select:focus,.f textarea:focus{outline:3px solid rgba(37,99,235,.13);border-color:#5c91ed}
-.f textarea{min-height:86px}
+.f input,.f select,.f textarea{width:100%;border:1px solid #d3dde9;border-radius:10px;padding:12px 13px;font:inherit;background:#fff}
+.f textarea{min-height:84px}
 .chk{flex-direction:row;align-items:center;gap:10px;font-weight:600}
 .chk input{width:auto}
 .grp{display:contents}
 .grp[hidden]{display:none}
-.res{background:var(--navy);color:#fff;border-radius:20px;padding:26px;position:sticky;top:96px;box-shadow:0 18px 50px rgba(9,30,61,.22)}
+.res{background:var(--navy);color:#fff;border-radius:18px;padding:26px;position:sticky;top:92px}
 .res .p{font-family:'Bricolage Grotesque',sans-serif;font-size:2.1rem;font-weight:800;margin:6px 0}
 .res small{color:#cfe0fa;display:block}
-.res ul{padding-left:18px;color:#e4efff;font-size:.9rem}
+.res ul{padding-left:18px;color:#e2eeff;font-size:.9rem}
 .res .btn{width:100%;margin-top:10px}
-.ok{margin-top:12px;font-weight:700;font-size:.95rem;border-radius:8px;padding:0}
+.ok{margin-top:12px;font-weight:700;font-size:.92rem;border-radius:8px}
 .ok:empty{display:none}
 .ok.good,.ok.err,.ok.info{padding:10px 12px}
 .ok.good{background:#dcfce7;color:#14532d}
 .ok.err{background:#fee2e2;color:#7f1d1d}
 .ok.info{background:rgba(255,255,255,.16);color:#fff}
-.note{color:#737e90;font-size:.82rem;margin:10px 0 0}
-details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:10px 0}
+
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700}
-details p{margin:10px 0 0;color:var(--muted);line-height:1.7}
-.band{padding:68px 0;background:linear-gradient(120deg,#0a1d36,#123f78);color:#fff;text-align:center}
+details p{margin:10px 0 0;color:var(--muted)}
+
+.band{background:linear-gradient(120deg,#07172d,var(--navy-2));color:#fff;padding:64px 0;text-align:center}
 .band h2{color:#fff}
-.band p{color:#d2e0f3;margin:0 auto 18px;max-width:560px}
-footer{background:#07172d;color:#c6d3e4;padding:38px 0 100px;font-size:.9rem}
-.fi{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
-footer strong{color:#fff}
-footer a{font-weight:700;margin-right:14px;color:#d7e4f5}
-footer a:hover{color:#fff}
-.ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:620px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:0 18px 60px rgba(0,0,0,.15);display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:.85rem}
+.band p{color:#d5e3f5;max-width:560px;margin:0 auto 20px}
+
+footer{background:#07172d;color:#c6d3e4;padding:36px 0 92px;font-size:.9rem}
+.fi{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{font-weight:700;margin-right:14px;color:#fff}
+
+.ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:620px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 16px 40px rgba(0,0,0,.18);display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:.86rem}
 .ck[hidden]{display:none}
-.ck p{margin:0;flex:1 1 260px;color:#344056}
-.ck .btn{padding:9px 16px;font-size:.88rem}
-.pb{display:none}
+.ck p{margin:0;flex:1 1 260px}
 .mob{display:none}
-@media(max-width:980px){
-  .nav{align-items:flex-start;flex-direction:column;padding:12px 0;min-height:unset}
-  .nl{width:100%;overflow-x:auto;padding:5px 0 10px;white-space:nowrap}
-  .hg{grid-template-columns:1fr .82fr;gap:28px}
-  .g3,.steps{grid-template-columns:1fr 1fr}
-  .est{grid-template-columns:1fr}
+[data-route][hidden]{display:none}
+
+@media(max-width:960px){
+  .nav-links{display:none}
+  .tel-pill{display:none}
+  .hg,.g3,.steps,.est{grid-template-columns:1fr}
   .res{position:static}
 }
-@media(max-width:720px){
-  .c{width:min(100% - 32px,560px)}
-  .brand img{height:46px}
-  .nl{gap:14px;font-size:.82rem}
-  .nl .btn{padding:10px 15px}
-  .hg,.g2,.g3,.steps,.fg{grid-template-columns:1fr}
-  .hero{padding:58px 0 62px}
-  .hero h1{font-size:clamp(2.5rem,12vw,3.9rem)}
-  .s{padding:54px 0}
+@media(max-width:640px){
+  .fg{grid-template-columns:1fr}
+  .hero,.page-head{padding:52px 0}
+  .s{padding:56px 0}
   .acts .btn{width:100%}
-  .tick{display:grid;gap:8px}
-  .pb{position:fixed;left:10px;right:10px;bottom:84px;z-index:29;background:#123a70;color:#fff;border-radius:10px;padding:10px 14px;box-shadow:0 5px 24px rgba(11,30,57,.35);display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.85rem}
-  .pb[hidden]{display:none}
-  .pb strong{font-size:1.05rem;margin-left:6px}
-  .pb a{color:#93c5fd;font-weight:700;white-space:nowrap}
-  .mob{display:flex;position:fixed;z-index:30;left:10px;right:10px;bottom:10px;gap:8px;padding:8px;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 28px rgba(0,0,0,.18)}
-  .mob .btn{flex:1;padding:11px 6px;font-size:.85rem}
-  body{padding-bottom:78px}
+  .mob{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:35;gap:8px;padding:8px;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
+  .mob .btn{flex:1;padding:11px 8px;font-size:.86rem}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"SAFI-LINK Services","url":"https://www.safi-link.ca","email":"contact@safi-link.ca","telephone":"+16138593343","areaServed":["Ottawa","Gatineau"],"serviceType":["Déménagement / Moving","Débarras / Junk removal"],"logo":"https://www.safi-link.ca/logo.png","image":"https://www.safi-link.ca/logo.png","description":"SAFI-LINK : déménagement et débarras (junk removal) à Ottawa et Gatineau. Estimez votre prix en ligne ou appelez-nous au 613-859-3343."}</script>
 </head>
 <body>
-<header>
-  <div class="c nav">
-    <a class="brand" href="#accueil" aria-label="SAFI-LINK Services"><img src="/logo.png" alt="SAFI-LINK Services" width="216" height="50"></a>
-    <nav class="nl">
-      <a href="#accueil" data-i18n="nav_home">Accueil</a>
-      <a href="#services" data-i18n="nav_services">Services</a>
-      <a href="#tarifs" data-i18n="nav_pricing">Tarifs</a>
-      <a href="#a-propos" data-i18n="nav_about">À propos</a>
-      <a href="#estimation" data-i18n="nav_estimate">Estimation</a>
-      <a class="tl" href="tel:+16138593343">613-859-3343</a>
-      <button class="lg" id="lg" type="button">EN</button>
-      <a class="btn bp" href="#estimation" data-i18n="cta_price">Estimer mon prix</a>
+<header class="hdr">
+  <div class="c hdr-in">
+    <a class="brand" href="/" data-nav="/" aria-label="SAFI-LINK Services"><img src="/logo.png" alt="SAFI-LINK Services" width="170" height="42"></a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="/" data-nav="/" data-i18n="nav_home">Accueil</a>
+      <a href="/services/" data-nav="/services/" data-i18n="nav_services">Services</a>
+      <a href="/tarifs/" data-nav="/tarifs/" data-i18n="nav_pricing">Tarifs</a>
+      <a href="/a-propos/" data-nav="/a-propos/" data-i18n="nav_about">À propos</a>
+      <a href="/estimation/" data-nav="/estimation/" data-i18n="nav_estimate">Estimation</a>
     </nav>
+    <div class="hdr-actions">
+      <a class="tel-pill" href="tel:+16138593343">613-859-3343</a>
+      <button class="lang-btn" id="lg" type="button">EN</button>
+      <a class="btn bp" href="/estimation/" data-nav="/estimation/" data-i18n="cta_price">Estimer</a>
+    </div>
   </div>
 </header>
 
 <main>
   <!-- ACCUEIL -->
-  <section class="hero" id="accueil">
-    <div class="c hg">
-      <div>
-        <div class="k" style="color:#a9cbff;margin-bottom:18px" data-i18n="hero_k">SAFI-LINK SERVICES · OTTAWA–GATINEAU</div>
-        <h1 data-i18n-html="hero_h1">Votre prochain déménagement, <em>en toute confiance.</em></h1>
-        <p data-i18n="hero_p">Déménagement et débarras, avec une estimation en ligne simple et une équipe qui prend soin de vos biens. Estimez votre projet ci-dessous ou appelez-nous directement au 613-859-3343.</p>
-        <div class="acts">
-          <a class="btn bp" href="#estimation" data-i18n="cta_project">Estimer mon projet</a>
+  <div data-route="/">
+    <section class="hero">
+      <div class="c hg">
+        <div>
+          <div class="k" data-i18n="hero_k">SAFI-LINK SERVICES · OTTAWA–GATINEAU</div>
+          <h1 data-i18n-html="hero_h1">Votre prochain déménagement, <em>en toute confiance.</em></h1>
+          <p data-i18n="hero_p">Déménagement et débarras avec estimation en ligne instantanée. Appelez-nous au 613-859-3343 pour réserver ou confirmer votre tarif.</p>
+          <div class="acts">
+            <a class="btn bp" href="/estimation/" data-nav="/estimation/" data-i18n="cta_project">Estimer mon projet</a>
+            <a class="btn bg" href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a>
+          </div>
+          <div class="tick">
+            <span data-i18n="tick_1">Réponse directe par téléphone</span>
+            <span data-i18n="tick_2">Ottawa • Gatineau • Hull • Aylmer • Kanata • Orléans</span>
+          </div>
+        </div>
+        <div class="tw">
+          <svg viewBox="0 0 420 190" role="img" aria-label="Camion selon le volume">
+            <line x1="6" y1="168" x2="414" y2="168" stroke="#101c2e" stroke-width="3"/>
+            <rect class="cargo" x="14" y="24" width="270" height="124" rx="3"/>
+            <g id="fill"><rect x="14" y="24" width="270" height="124" rx="3"/><path d="M14 66H284M14 108H284M104 24V148M194 24V148" stroke="#0c2a52" stroke-opacity=".22" stroke-width="3"/></g>
+            <path class="cab" d="M292 52h62l36 40v56h-98z"/><path d="M304 64h42l24 28h-66z" fill="#fff" fill-opacity=".85"/>
+            <circle class="wh" cx="70" cy="152" r="19"/><circle class="wh" cx="230" cy="152" r="19"/><circle class="wh" cx="350" cy="152" r="19"/>
+          </svg>
+          <label for="vol" data-i18n="truck_q">Combien de camion ?</label>
+          <input type="range" id="vol" min="0" max="4" step="1" value="2">
+          <div class="rl"><span data-i18n="truck_min">Quelques articles</span><span data-i18n="truck_max">Camion plein</span></div>
+          <div class="tl2"><b id="vp">450 $</b><span id="vl">½ camion</span></div>
+          <p class="note" data-i18n="truck_note">Débarras : prix indicatif selon le volume.</p>
+          <a class="btn bp" href="/estimation/?sv=jun" data-nav="/estimation/?sv=jun" data-i18n="cta_exact">Obtenir mon prix exact</a>
+        </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="c">
+        <h2 data-i18n="band_h2">Besoin d’un camion ou d’un débarras ?</h2>
+        <p data-i18n="band_p">Parlez directement à notre équipe au 613-859-3343.</p>
+        <div class="acts" style="justify-content:center">
+          <a class="btn bl" href="/estimation/" data-nav="/estimation/" data-i18n="cta_price">Estimer</a>
           <a class="btn bg" href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a>
         </div>
-        <div class="tick">
-          <span data-i18n="tick_1">Réponse rapide par téléphone</span>
-          <span data-i18n="tick_2">Ottawa • Gatineau • Hull • Aylmer • Kanata • Orléans</span>
-          <span data-i18n="tick_3">Prix estimé en ligne</span>
-        </div>
       </div>
-      <div class="tw">
-        <svg viewBox="0 0 420 190" role="img" aria-label="Camion se remplissant selon le volume choisi">
-          <line x1="6" y1="168" x2="414" y2="168" stroke="#10151c" stroke-width="3"/>
-          <rect class="cargo" x="14" y="24" width="270" height="124" rx="3"/>
-          <g id="fill"><rect x="14" y="24" width="270" height="124" rx="3"/><path d="M14 66H284M14 108H284M104 24V148M194 24V148" stroke="#0c2a52" stroke-opacity=".22" stroke-width="3"/></g>
-          <path class="cab" d="M292 52h62l36 40v56h-98z"/><path d="M304 64h42l24 28h-66z" fill="#fff" fill-opacity=".85"/>
-          <circle class="wh" cx="70" cy="152" r="19"/><circle class="wh" cx="230" cy="152" r="19"/><circle class="wh" cx="350" cy="152" r="19"/>
-        </svg>
-        <label for="vol" data-i18n="truck_q">Combien de camion ?</label>
-        <input type="range" id="vol" min="0" max="4" step="1" value="2">
-        <div class="rl"><span data-i18n="truck_min">Quelques articles</span><span data-i18n="truck_max">Camion plein</span></div>
-        <div class="tl2"><b id="vp">450 $</b><span id="vl">½ camion</span></div>
-        <p class="note" data-i18n="truck_note">Débarras : prix indicatif selon le volume. Le prix exact tient compte de l’accès.</p>
-        <a class="btn bp" href="#estimation" data-i18n="cta_exact">Obtenir mon prix exact</a>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <!-- SERVICES -->
-  <section class="s" id="services">
-    <div class="c">
-      <div class="sh">
-        <div class="k" data-i18n="nav_services">Services</div>
-        <h2 data-i18n="srv_h2">Ce que nous faisons</h2>
-        <p data-i18n="srv_p">Tout est détaillé ici pour que vous sachiez à quoi vous attendre, à Ottawa et Gatineau.</p>
-      </div>
-      <div class="g3">
-        <div class="card">
-          <h3 data-i18n="srv_res_t">Déménagement résidentiel</h3>
-          <p data-i18n="srv_res_p">Appartement, condo ou maison.</p>
-          <ul><li data-i18n="srv_res_1">Chargement, transport, déchargement</li><li data-i18n="srv_res_2">Protection des meubles</li></ul>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_com_t">Déménagement commercial</h3>
-          <p data-i18n="srv_com_p">Bureaux, mobilier et équipement.</p>
-          <ul><li data-i18n="srv_com_1">Planification selon vos heures d’ouverture</li><li data-i18n="srv_com_2">Déménagement par étapes possible</li></ul>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_fur_t">Transport de meubles</h3>
-          <p data-i18n="srv_fur_p">Un meuble ou quelques objets volumineux.</p>
-          <ul><li data-i18n="srv_fur_1">Achat en ligne, Kijiji, Marketplace</li><li data-i18n="srv_fur_2">Ramassage et livraison</li></ul>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_jun_t">Débarras (junk removal)</h3>
-          <p data-i18n="srv_jun_p">Enlèvement d’encombrants, résidentiel et commercial.</p>
-          <ul><li data-i18n="srv_jun_1">Après rénovation ou chantier</li><li data-i18n="srv_jun_2">Tri et chargement inclus</li></ul>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_pac_t">Emballage &amp; protection</h3>
-          <p data-i18n="srv_pac_p">Protection des articles fragiles et des meubles.</p>
-          <ul><li data-i18n="srv_pac_1">Option ajoutée à votre estimation</li></ul>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_ld_t">Longue distance</h3>
-          <p data-i18n="srv_ld_p">Vers une autre ville ou région.</p>
-          <ul><li data-i18n="srv_ld_1">Soumission personnalisée selon le trajet</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div data-route="/services/" hidden>
+    <section class="page-head"><div class="c"><div class="k" data-i18n="nav_services">Services</div><h1 data-i18n="srv_h2">Ce que nous faisons</h1><p data-i18n="srv_p">Déménagement, transport de meubles et débarras des deux côtés de la rivière.</p></div></section>
+    <section class="s"><div class="c"><div class="g3">
+      <div class="card"><h3 data-i18n="srv_res_t">Déménagement résidentiel</h3><p data-i18n="srv_res_p">Appartement, condo ou maison.</p><ul><li data-i18n="srv_res_1">Chargement, transport, déchargement</li><li data-i18n="srv_res_2">Protection des meubles</li></ul><a class="btn bp" href="/estimation/?sv=dem" data-nav="/estimation/?sv=dem" data-i18n="cta_est_dem">Estimer mon déménagement</a></div>
+      <div class="card"><h3 data-i18n="srv_com_t">Déménagement commercial</h3><p data-i18n="srv_com_p">Bureaux, mobilier et équipement.</p><ul><li data-i18n="srv_com_1">Horaires flexibles</li><li data-i18n="srv_com_2">Par étapes possible</li></ul><a class="btn bp" href="/estimation/?sv=dem" data-nav="/estimation/?sv=dem" data-i18n="cta_est_srv">Estimer</a></div>
+      <div class="card"><h3 data-i18n="srv_jun_t">Débarras (junk removal)</h3><p data-i18n="srv_jun_p">Enlèvement d’encombrants.</p><ul><li data-i18n="srv_jun_1">Après rénovation ou chantier</li><li data-i18n="srv_jun_2">Tri et chargement inclus</li></ul><a class="btn bp" href="/estimation/?sv=jun" data-nav="/estimation/?sv=jun" data-i18n="cta_est_jun">Estimer mon débarras</a></div>
+    </div></div></section>
+  </div>
 
   <!-- TARIFS -->
-  <section class="s soft" id="tarifs">
-    <div class="c">
-      <div class="sh">
-        <div class="k" data-i18n="nav_pricing">Tarifs</div>
-        <h2 data-i18n="pr_h2">Des tarifs simples et clairs</h2>
-        <p data-i18n="pr_p">Prix indicatifs en ligne. Pour un prix ferme, utilisez l’estimateur ou appelez-nous au 613-859-3343.</p>
-      </div>
-      <div class="g3">
-        <div class="card">
-          <h3 data-i18n="srv_fur_t">Transport de meubles</h3>
-          <div class="pr" data-i18n="pr_rate">139 $ / h</div>
-          <p data-i18n="pr_min1">Minimum 1 heure (2 déménageurs).</p>
-          <ul><li data-i18n="pr_truck">Camion inclus (rayon 50 km) : forfait 180 $</li><li data-i18n="pr_1to3">Idéal pour 1 à 3 meubles</li></ul>
-          <a class="btn bp" href="#estimation" style="width:100%;margin-top:16px" data-i18n="cta_est_srv">Estimer ce service</a>
-        </div>
-        <div class="card pop">
-          <span class="bd" data-i18n="pr_pop">Le plus populaire</span>
-          <h3 data-i18n="pr_full_t">Déménagement complet</h3>
-          <div class="pr" data-i18n="pr_rate">139 $ / h</div>
-          <p data-i18n="pr_min3">Minimum 3 heures (2 déménageurs).</p>
-          <ul><li data-i18n="pr_truck">Camion inclus (rayon 50 km) : forfait 180 $</li><li data-i18n="srv_res_2">Protection des meubles</li><li data-i18n="pr_rescom">Résidentiel et commercial</li></ul>
-          <a class="btn bp" href="#estimation" style="width:100%;margin-top:16px" data-i18n="cta_est_dem">Estimer mon déménagement</a>
-        </div>
-        <div class="card">
-          <h3 data-i18n="srv_jun_t">Débarras (junk removal)</h3>
-          <div class="pr" data-i18n="pr_jun">Dès 120 $</div>
-          <p data-i18n="pr_jun_p">Selon le volume dans le camion.</p>
-          <ul><li data-i18n="pr_q">¼ de camion : 250 $</li><li data-i18n="pr_h">½ camion : 450 $</li><li data-i18n="pr_f">Camion plein : 850 $</li></ul>
-          <a class="btn bp" href="#estimation" style="width:100%;margin-top:16px" data-i18n="cta_est_jun">Estimer mon débarras</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div data-route="/tarifs/" hidden>
+    <section class="page-head"><div class="c"><div class="k" data-i18n="nav_pricing">Tarifs</div><h1 data-i18n="pr_h2">Des tarifs simples et clairs</h1><p data-i18n="pr_p">Fourchettes indicatives. Appelez le 613-859-3343 pour confirmer votre disponibilité.</p></div></section>
+    <section class="s soft"><div class="c"><div class="g3">
+      <div class="card"><h3 data-i18n="srv_fur_t">Transport de meubles</h3><div class="pr" data-i18n="pr_rate">139 $ / h</div><p data-i18n="pr_min1">Minimum 1 h (2 déménageurs).</p><ul><li data-i18n="pr_truck">Camion (50 km) : 180 $</li></ul><a class="btn bp" href="/estimation/?sv=dem" data-nav="/estimation/?sv=dem" data-i18n="cta_est_srv">Estimer</a></div>
+      <div class="card pop"><span class="bd" data-i18n="pr_pop">Le plus populaire</span><h3 data-i18n="pr_full_t">Déménagement complet</h3><div class="pr" data-i18n="pr_rate">139 $ / h</div><p data-i18n="pr_min3">Minimum 3 h (2 déménageurs).</p><ul><li data-i18n="pr_truck">Camion (50 km) : 180 $</li><li data-i18n="srv_res_2">Protection des meubles</li></ul><a class="btn bl" href="/estimation/?sv=dem" data-nav="/estimation/?sv=dem" data-i18n="cta_est_dem">Estimer mon déménagement</a></div>
+      <div class="card"><h3 data-i18n="srv_jun_t">Débarras (junk removal)</h3><div class="pr" data-i18n="pr_jun">Dès 120 $</div><p data-i18n="pr_jun_p">Selon le volume.</p><ul><li data-i18n="pr_h">½ camion : 450 $</li><li data-i18n="pr_f">Plein : 850 $</li></ul><a class="btn bp" href="/estimation/?sv=jun" data-nav="/estimation/?sv=jun" data-i18n="cta_est_jun">Estimer mon débarras</a></div>
+    </div></div></section>
+  </div>
 
   <!-- À PROPOS -->
-  <section class="s" id="a-propos">
-    <div class="c">
-      <div class="sh">
-        <div class="k" data-i18n="ab_k">Confiance locale</div>
-        <h2 data-i18n="ab_h2">Pourquoi choisir SAFI-LINK à Ottawa-Gatineau</h2>
-        <p data-i18n="ab_p">Un service direct, sans intermédiaire ni perte de temps, pensé pour les clients qui veulent un travail propre et une réponse claire.</p>
+  <div data-route="/a-propos/" hidden>
+    <section class="page-head"><div class="c"><div class="k" data-i18n="nav_about">À propos</div><h1 data-i18n="ab_h2">Service local Ottawa–Gatineau</h1><p data-i18n="ab_p">Équipe directe, ponctuelle et soigneuse. Pas d’intermédiaire inutile.</p></div></section>
+    <section class="s"><div class="c">
+      <div class="steps">
+        <div class="st"><b>1</b><h3 data-i18n="st_1_t">Estimez</h3><p data-i18n="st_1_p">Prix calculé en direct.</p></div>
+        <div class="st"><b>2</b><h3 data-i18n="st_2_t">Appelez ou envoyez</h3><p data-i18n="st_2_p">613-859-3343 ou formulaire.</p></div>
+        <div class="st"><b>3</b><h3 data-i18n="st_3_t">Confirmation</h3><p data-i18n="st_3_p">Validation rapide.</p></div>
+        <div class="st"><b>4</b><h3 data-i18n="st_4_t">Jour J</h3><p data-i18n="st_4_p">Prise en charge complète.</p></div>
       </div>
-      <div class="g3">
-        <div class="card">
-          <h3 data-i18n="ab_1_t">Réponse rapide</h3>
-          <p data-i18n="ab_1_p">Obtenez une estimation immédiate en ligne ou appelez-nous directement au 613-859-3343.</p>
-        </div>
-        <div class="card">
-          <h3 data-i18n="ab_2_t">Protection et soin</h3>
-          <p data-i18n="ab_2_p">Meubles protégés, passages dégagés et travail soigné du début à la fin.</p>
-        </div>
-        <div class="card">
-          <h3 data-i18n="ab_3_t">Vraiment local : Ottawa &amp; Gatineau</h3>
-          <p data-i18n="ab_3_p">Intervention des deux côtés de la rivière (Hull, Aylmer, Gatineau, Ottawa, Kanata, Orléans).</p>
-        </div>
+      <div style="margin-top:42px"><h2 data-i18n="faq_h2">Questions fréquentes</h2>
+        <details><summary data-i18n="faq_1_q">Comment obtenir une réponse rapide ?</summary><p data-i18n="faq_1_a">Appelez directement le 613-859-3343 ou envoyez le formulaire d’estimation.</p></details>
+        <details><summary data-i18n="faq_2_q">Quelles zones couvrez-vous ?</summary><p data-i18n="faq_2_a">Ottawa, Gatineau, Hull, Aylmer, Kanata et Orléans.</p></details>
       </div>
-      <div class="steps" style="margin-top:36px">
-        <div class="st"><b>1</b><h3 data-i18n="st_1_t">Estimez</h3><p data-i18n="st_1_p">Remplissez le formulaire, le prix s’affiche.</p></div>
-        <div class="st"><b>2</b><h3 data-i18n="st_2_t">Envoyez ou appelez</h3><p data-i18n="st_2_p">Un clic pour envoyer votre demande, ou appelez le 613-859-3343.</p></div>
-        <div class="st"><b>3</b><h3 data-i18n="st_3_t">Confirmation</h3><p data-i18n="st_3_p">Nous validons les détails et la date par téléphone ou par écrit.</p></div>
-        <div class="st"><b>4</b><h3 data-i18n="st_4_t">Jour J</h3><p data-i18n="st_4_p">L’équipe arrive et s’occupe de tout.</p></div>
-      </div>
-    </div>
-  </section>
+    </div></section>
+  </div>
 
   <!-- ESTIMATION -->
-  <section class="s soft" id="estimation">
-    <div class="c">
-      <div class="sh">
-        <div class="k" data-i18n="est_k">Estimation en ligne</div>
-        <h2 data-i18n="est_h2">Votre prix approximatif</h2>
-        <p data-i18n="est_p">Répondez aux questions : le prix se calcule en direct. Envoyez votre demande ou appelez-nous au 613-859-3343.</p>
-      </div>
+  <div data-route="/estimation/" hidden>
+    <section class="page-head"><div class="c"><div class="k" data-i18n="est_k">Estimation en ligne</div><h1 data-i18n="est_h2">Votre prix approximatif</h1></div></section>
+    <section class="s soft"><div class="c">
       <form id="f" class="est" novalidate>
-        <div class="panel">
-          <div class="fg">
-            <div class="f">
-              <label for="sv" data-i18n="lbl_sv">Service</label>
-              <select id="sv">
-                <option value="dem">Déménagement</option>
-                <option value="jun">Débarras (junk removal)</option>
-              </select>
-            </div>
-            <div class="f">
-              <label for="type" data-i18n="lbl_type">Type de projet</label>
-              <select id="type"></select>
-            </div>
-            <div class="f full">
-              <label for="size" data-i18n="lbl_size">Taille</label>
-              <select id="size"></select>
-            </div>
-
-            <div class="grp" id="g-dem">
-              <div class="f">
-                <label for="dist" data-i18n="lbl_dist">Distance</label>
-                <select id="dist">
-                  <option value="0" data-i18n="dist_0">Même ville / moins de 15 km</option>
-                  <option value="1" data-i18n="dist_1">Ottawa ⇄ Gatineau ou 15-50 km</option>
-                  <option value="2" data-i18n="dist_2">Plus de 50 km (soumission sur mesure)</option>
-                </select>
-              </div>
-              <div class="f">
-                <label for="acc" data-i18n="lbl_acc">Accès</label>
-                <select id="acc">
-                  <option value="0" data-i18n="acc_0">Rez-de-chaussée / ascenseur</option>
-                  <option value="1" data-i18n="acc_1">Escaliers (1-2 étages)</option>
-                  <option value="2" data-i18n="acc_2">Escaliers (3 étages et plus)</option>
-                </select>
-              </div>
-              <div class="f full chk"><input type="checkbox" id="pack"><label for="pack" data-i18n="chk_pack">Ajouter l’emballage et la protection</label></div>
-              <div class="f full chk"><input type="checkbox" id="heavy"><label for="heavy" data-i18n="chk_heavy">J’ai des objets très lourds (piano, coffre-fort, etc.)</label></div>
-            </div>
-
-            <div class="grp" id="g-jun" hidden>
-              <div class="f full">
-                <label for="jacc" data-i18n="lbl_acc">Accès</label>
-                <select id="jacc">
-                  <option value="0" data-i18n="jacc_0">Rez-de-chaussée / extérieur</option>
-                  <option value="1" data-i18n="acc_1">Escaliers (1-2 étages)</option>
-                  <option value="2" data-i18n="acc_2">Escaliers (3 étages et plus)</option>
-                </select>
-              </div>
-              <div class="f full chk"><input type="checkbox" id="jsort"><label for="jsort" data-i18n="chk_sort">Tri ou démontage nécessaire sur place</label></div>
-              <div class="f full chk"><input type="checkbox" id="jheavy"><label for="jheavy" data-i18n="chk_jheavy">Objets très lourds ou encombrants (électroménagers, piano, etc.)</label></div>
-            </div>
-
-            <div class="f"><label for="name" data-i18n="lbl_name">Nom complet *</label><input id="name" required></div>
-            <div class="f"><label for="phone" data-i18n="lbl_phone">Téléphone *</label><input id="phone" type="tel" required></div>
-            <div class="f"><label for="email" data-i18n="lbl_email">Courriel (facultatif)</label><input id="email" type="email"></div>
-            <div class="f"><label for="date" data-i18n="lbl_date">Date souhaitée</label><input id="date" type="date"></div>
-            <div class="f full"><label for="from" id="lfrom">Adresse ou quartier de départ *</label><input id="from" required></div>
-            <div class="f full" id="to-f"><label for="to" data-i18n="lbl_to">Adresse ou quartier d’arrivée (facultatif)</label><input id="to"></div>
-            <div class="f full"><label for="det" data-i18n="lbl_det">Précisions (facultatif)</label><textarea id="det"></textarea></div>
+        <div class="panel"><div class="fg">
+          <div class="f"><label for="sv" data-i18n="lbl_sv">Service</label><select id="sv"><option value="dem">Déménagement</option><option value="jun">Débarras (junk removal)</option></select></div>
+          <div class="f"><label for="type" data-i18n="lbl_type">Type</label><select id="type"></select></div>
+          <div class="f full"><label for="size" data-i18n="lbl_size">Taille</label><select id="size"></select></div>
+          <div class="grp" id="g-dem">
+            <div class="f"><label for="dist" data-i18n="lbl_dist">Distance</label><select id="dist"><option value="0" data-i18n="dist_0">Moins de 15 km</option><option value="1" data-i18n="dist_1">Ottawa ⇄ Gatineau (15–50 km)</option><option value="2" data-i18n="dist_2">Plus de 50 km (sur mesure)</option></select></div>
+            <div class="f"><label for="acc" data-i18n="lbl_acc">Accès</label><select id="acc"><option value="0" data-i18n="acc_0">Rez-de-chaussée / ascenseur</option><option value="1" data-i18n="acc_1">Escaliers 1–2 étages</option><option value="2" data-i18n="acc_2">Escaliers 3+ étages</option></select></div>
+            <div class="f full chk"><input type="checkbox" id="pack"><label for="pack" data-i18n="chk_pack">Emballage et protection</label></div>
+            <div class="f full chk"><input type="checkbox" id="heavy"><label for="heavy" data-i18n="chk_heavy">Objets très lourds (piano, coffre-fort)</label></div>
           </div>
-          <p class="note" data-i18n="est_note">* Obligatoire. Les taxes applicables peuvent s’ajouter.</p>
-        </div>
-
+          <div class="grp" id="g-jun" hidden>
+            <div class="f full"><label for="jacc" data-i18n="lbl_acc">Accès</label><select id="jacc"><option value="0" data-i18n="jacc_0">Rez-de-chaussée / extérieur</option><option value="1" data-i18n="acc_1">Escaliers 1–2 étages</option><option value="2" data-i18n="acc_2">Escaliers 3+ étages</option></select></div>
+            <div class="f full chk"><input type="checkbox" id="jsort"><label for="jsort" data-i18n="chk_sort">Tri ou démontage sur place</label></div>
+            <div class="f full chk"><input type="checkbox" id="jheavy"><label for="jheavy" data-i18n="chk_jheavy">Objets très lourds</label></div>
+          </div>
+          <div class="f"><label for="name" data-i18n="lbl_name">Nom complet *</label><input id="name" required></div>
+          <div class="f"><label for="phone" data-i18n="lbl_phone">Téléphone *</label><input id="phone" type="tel" required></div>
+          <div class="f"><label for="email" data-i18n="lbl_email">Courriel</label><input id="email" type="email"></div>
+          <div class="f"><label for="date" data-i18n="lbl_date">Date souhaitée</label><input id="date" type="date"></div>
+          <div class="f full"><label for="from" id="lfrom">Départ *</label><input id="from" required></div>
+          <div class="f full" id="to-f"><label for="to" data-i18n="lbl_to">Arrivée</label><input id="to"></div>
+          <div class="f full"><label for="det" data-i18n="lbl_det">Précisions</label><textarea id="det"></textarea></div>
+        </div></div>
         <aside class="res">
           <small data-i18n="res_lbl">Estimation indicative</small>
           <div class="p" id="price">—</div>
           <small id="hrs"></small>
-          <ul>
-            <li id="li-truck" data-i18n="res_truck">Camion inclus dans un rayon de 50 km</li>
-            <li data-i18n="res_conf">Prix final confirmé par téléphone ou écrit</li>
-          </ul>
-          <button class="btn bp" id="bf" type="button" style="background:#fff;color:#0b1f3a" data-i18n="btn_send">Envoyer ma demande</button>
+          <ul><li id="li-truck" data-i18n="res_truck">Camion inclus (rayon 50 km)</li><li data-i18n="res_conf">Confirmation par appel ou écrit</li></ul>
+          <button class="btn bl" id="bf" type="button" data-i18n="btn_send">Envoyer ma demande</button>
           <button class="btn bo" id="bm" type="button" data-i18n="btn_email">Par courriel</button>
           <a class="btn bg" href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a>
           <div class="ok" id="ok"></div>
         </aside>
       </form>
-    </div>
-  </section>
+    </div></section>
+  </div>
 
-  <!-- FAQ -->
-  <section class="s" id="faq">
-    <div class="c">
-      <div class="sh">
-        <div class="k" data-i18n="faq_k">Questions fréquentes</div>
-        <h2 data-i18n="faq_h2">Toutes les réponses</h2>
-      </div>
-      <details><summary data-i18n="faq_1_q">Comment obtenir un prix ?</summary><p data-i18n="faq_1_a">Utilisez l’estimateur ci-dessus pour obtenir une fourchette immédiate, ou appelez-nous au 613-859-3343.</p></details>
-      <details><summary data-i18n="faq_2_q">Quand aurai-je une réponse ?</summary><p data-i18n="faq_2_a">Nous sommes souvent sur le terrain. Appelez-nous au 613-859-3343 ou envoyez votre demande en ligne : nous vous rappelons ou répondons par courriel dès que possible.</p></details>
-      <details><summary data-i18n="faq_3_q">Quelles zones desservez-vous ?</summary><p data-i18n="faq_3_a">Ottawa-Gatineau et environs (Hull, Aylmer, Kanata, Orléans). Pour une destination plus éloignée, choisissez « Plus de 50 km ».</p></details>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="c">
-      <h2 data-i18n="band_h2">Prêt à déménager ou à vous débarrasser ?</h2>
-      <p data-i18n="band_p">Obtenez votre prix en ligne ou appelez-nous directement au 613-859-3343.</p>
-      <div class="acts" style="justify-content:center">
-        <a class="btn bl" href="#estimation" data-i18n="cta_price">Estimer mon prix</a>
-        <a class="btn bg" href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a>
-      </div>
-    </div>
-  </section>
+  <!-- 404 -->
+  <div data-route="/404/" hidden>
+    <section class="s"><div class="c"><h1 data-i18n="nf_h1">Page introuvable</h1><p data-i18n="nf_p">Cette page n’existe pas ou a été déplacée.</p><div class="acts"><a class="btn bp" href="/" data-nav="/" data-i18n="nf_home">Retour à l’accueil</a><a class="btn bg" href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a></div></div></section>
+  </div>
 </main>
 
 <footer>
   <div class="c fi">
-    <div><strong>SAFI-LINK Services</strong><br>© <span id="y">2026</span> <span data-i18n="ft_rights">Tous droits réservés. Zone : Ottawa-Gatineau</span></div>
-    <div><a href="#services" data-i18n="nav_services">Services</a><a href="#tarifs" data-i18n="nav_pricing">Tarifs</a><a href="#a-propos" data-i18n="nav_about">À propos</a><a href="#estimation" data-i18n="nav_estimate">Estimation</a></div>
-    <div><a href="mailto:contact@safi-link.ca">contact@safi-link.ca</a><a href="tel:+16138593343" data-i18n="cta_call_full">Appeler : 613-859-3343</a></div>
+    <div><strong>SAFI-LINK Services</strong><br>© <span id="y">2026</span> <span data-i18n="ft_rights">Ottawa–Gatineau</span></div>
+    <div>
+      <a href="/services/" data-nav="/services/" data-i18n="nav_services">Services</a>
+      <a href="/tarifs/" data-nav="/tarifs/" data-i18n="nav_pricing">Tarifs</a>
+      <a href="/a-propos/" data-nav="/a-propos/" data-i18n="nav_about">À propos</a>
+      <a href="/estimation/" data-nav="/estimation/" data-i18n="nav_estimate">Estimation</a>
+    </div>
+    <div><a href="mailto:contact@safi-link.ca">contact@safi-link.ca</a><a href="tel:+16138593343">613-859-3343</a></div>
   </div>
 </footer>
 
 <div class="ck" id="ck" hidden>
-  <p data-i18n="ck_p">Nous utilisons un témoin de mesure publicitaire (Google) pour savoir quelles annonces fonctionnent. Aucune information de votre formulaire n’est envoyée à Google.</p>
-  <div style="display:flex;gap:8px"><button class="btn bp" id="ck-y" type="button" data-i18n="ck_y">Accepter</button><button class="btn bq" id="ck-n" type="button" data-i18n="ck_n">Refuser</button></div>
+  <p data-i18n="ck_p">Témoin de mesure Google Ads uniquement (aucune donnée de formulaire envoyée à Google).</p>
+  <button class="btn bp" id="ck-y" type="button" data-i18n="ck_y">Accepter</button>
+  <button class="btn bq" id="ck-n" type="button" data-i18n="ck_n">Refuser</button>
 </div>
-<div class="pb" id="pb" hidden><span><span data-i18n="res_lbl">Estimation indicative</span><strong id="pbp">—</strong></span><a href="#bf" data-i18n="pb_send">Envoyer</a></div>
-<div class="mob"><a class="btn bp" href="#estimation" data-i18n="cta_price">Estimer mon prix</a><a class="btn bg" href="tel:+16138593343" data-i18n="cta_call">Appeler</a></div>
+<div class="mob"><a class="btn bp" href="/estimation/" data-nav="/estimation/" data-i18n="cta_price">Estimer</a><a class="btn bg" href="tel:+16138593343" data-i18n="cta_call">Appeler</a></div>
 
 <script>
-var CFG={
-  email:"contact@safi-link.ca", tel:"16138593343",
-  endpoint:"https://formsubmit.co/ajax/993bec34bce415c71ca12427871092f8",
-  gads:{id:"AW-18587324062",label:"4DAaCNLkvbwdEJ6dkJ9F"},
-  rate:139, truck:180,
-  minHours:{mres:3,mcom:3,mmeuble:1},
-  dist:[0,0,0], access:[0,0.1,0.2], pack:0.25, heavy:80,
-  jheavy:60, jsort:0.15, range:0.15
-};
-var MS=[["Quelques meubles et boîtes (1 à 2 pièces)","A few items & boxes (1–2 rooms)",2],["Studio / 1½","Studio / 1½",2.5],["2½","2½ (1 bedroom)",3.5],["3½","3½ (2 bedrooms)",4.5],["4½","4½ (3 bedrooms)",6],["5½ et plus / maison","5½+ / house",8]];
-var JS_=[["Quelques articles (1 à 3)","A few items (1–3)",120,0.5],["¼ de camion","¼ truckload",250,1],["½ camion","½ truckload",450,2],["¾ de camion","¾ truckload",650,3],["Camion plein","Full truck",850,4]];
-var SIZES={
-  mres:MS,
-  mcom:[["Petit bureau (1-3 postes)","Small office (1–3 desks)",3],["Bureau moyen (4-10 postes)","Medium office (4–10 desks)",6],["Grand local / commerce","Large space / store",9]],
-  mmeuble:[["1 meuble","1 item",1],["2-3 meubles","2–3 items",1.5],["Plusieurs gros meubles","Several large items",2.5]],
-  jres:JS_,jcom:JS_,jchan:JS_
-};
-var TYPES={
-  dem:[["mres","Résidentiel","Residential"],["mcom","Commercial","Commercial"],["mmeuble","Transport de meubles seulement","Furniture transport only"]],
-  jun:[["jres","Résidentiel","Residential"],["jcom","Commercial","Commercial"],["jchan","Après rénovation ou chantier","After renovation or construction"]]
-};
+var CFG={email:"contact@safi-link.ca",tel:"16138593343",endpoint:"https://formsubmit.co/ajax/993bec34bce415c71ca12427871092f8",gads:{id:"AW-18587324062",label:"4DAaCNLkvbwdEJ6dkJ9F"},rate:139,truck:180,minHours:{mres:3,mcom:3,mmeuble:1},dist:[0,0,0],access:[0,0.1,0.2],pack:.25,heavy:80,jheavy:60,jsort:.15,range:.15};
+var MS=[["Quelques meubles (1–2 pièces)","A few items (1–2 rooms)",2],["Studio / 1½","Studio / 1½",2.5],["2½","2½ (1 bed)",3.5],["3½","3½ (2 beds)",4.5],["4½","4½ (3 beds)",6],["5½+ / maison","5½+ / house",8]];
+var JS_=[["Quelques articles","A few items",120,.5],["¼ camion","¼ truck",250,1],["½ camion","½ truck",450,2],["¾ camion","¾ truck",650,3],["Camion plein","Full truck",850,4]];
+var SIZES={mres:MS,mcom:[["Petit bureau","Small office",3],["Bureau moyen","Medium office",6],["Grand local","Large space",9]],mmeuble:[["1 meuble","1 item",1],["2–3 meubles","2–3 items",1.5],["Plusieurs gros meubles","Several large items",2.5]],jres:JS_,jcom:JS_,jchan:JS_};
+var TYPES={dem:[["mres","Résidentiel","Residential"],["mcom","Commercial","Commercial"],["mmeuble","Transport de meubles","Furniture only"]],jun:[["jres","Résidentiel","Residential"],["jcom","Commercial","Commercial"],["jchan","Après rénovation","Post-reno"]]};
 var I18N={
-  fr:{
-    title:"Déménagement et débarras à Ottawa-Gatineau | SAFI-LINK",
-    desc:"SAFI-LINK : déménagement et débarras (junk removal) à Ottawa et Gatineau. Estimez votre prix en ligne ou appelez-nous au 613-859-3343.",
-    nav_home:"Accueil",nav_services:"Services",nav_pricing:"Tarifs",nav_about:"À propos",nav_estimate:"Estimation",
-    cta_price:"Estimer mon prix",cta_project:"Estimer mon projet",cta_call:"Appeler",cta_call_full:"Appeler : 613-859-3343",
-    cta_exact:"Obtenir mon prix exact",cta_est_srv:"Estimer ce service",cta_est_dem:"Estimer mon déménagement",cta_est_jun:"Estimer mon débarras",
-    hero_k:"SAFI-LINK SERVICES · OTTAWA–GATINEAU",
-    hero_h1:"Votre prochain déménagement, <em>en toute confiance.</em>",
-    hero_p:"Déménagement et débarras, avec une estimation en ligne simple et une équipe qui prend soin de vos biens. Estimez votre projet ci-dessous ou appelez-nous directement au 613-859-3343.",
-    tick_1:"Réponse rapide par téléphone",tick_2:"Ottawa • Gatineau • Hull • Aylmer • Kanata • Orléans",tick_3:"Prix estimé en ligne",
-    truck_q:"Combien de camion ?",truck_min:"Quelques articles",truck_max:"Camion plein",
-    truck_note:"Débarras : prix indicatif selon le volume. Le prix exact tient compte de l’accès.",
-    srv_h2:"Ce que nous faisons",srv_p:"Tout est détaillé ici pour que vous sachiez à quoi vous attendre, à Ottawa et Gatineau.",
-    srv_res_t:"Déménagement résidentiel",srv_res_p:"Appartement, condo ou maison.",srv_res_1:"Chargement, transport, déchargement",srv_res_2:"Protection des meubles",
-    srv_com_t:"Déménagement commercial",srv_com_p:"Bureaux, mobilier et équipement.",srv_com_1:"Planification selon vos heures d’ouverture",srv_com_2:"Déménagement par étapes possible",
-    srv_fur_t:"Transport de meubles",srv_fur_p:"Un meuble ou quelques objets volumineux.",srv_fur_1:"Achat en ligne, Kijiji, Marketplace",srv_fur_2:"Ramassage et livraison",
-    srv_jun_t:"Débarras (junk removal)",srv_jun_p:"Enlèvement d’encombrants, résidentiel et commercial.",srv_jun_1:"Après rénovation ou chantier",srv_jun_2:"Tri et chargement inclus",
-    srv_pac_t:"Emballage & protection",srv_pac_p:"Protection des articles fragiles et des meubles.",srv_pac_1:"Option ajoutée à votre estimation",
-    srv_ld_t:"Longue distance",srv_ld_p:"Vers une autre ville ou région.",srv_ld_1:"Soumission personnalisée selon le trajet",
-    pr_h2:"Des tarifs simples et clairs",pr_p:"Prix indicatifs en ligne. Pour un prix ferme, utilisez l’estimateur ou appelez-nous au 613-859-3343.",
-    pr_rate:"139 $ / h",pr_min1:"Minimum 1 heure (2 déménageurs).",pr_min3:"Minimum 3 heures (2 déménageurs).",
-    pr_truck:"Camion inclus (rayon 50 km) : forfait 180 $",pr_1to3:"Idéal pour 1 à 3 meubles",pr_pop:"Le plus populaire",
-    pr_full_t:"Déménagement complet",pr_rescom:"Résidentiel et commercial",pr_jun:"Dès 120 $",pr_jun_p:"Selon le volume dans le camion.",
-    pr_q:"¼ de camion : 250 $",pr_h:"½ camion : 450 $",pr_f:"Camion plein : 850 $",
-    ab_k:"Confiance locale",ab_h2:"Pourquoi choisir SAFI-LINK à Ottawa-Gatineau",
-    ab_p:"Un service direct, sans intermédiaire ni perte de temps, pensé pour les clients qui veulent un travail propre et une réponse claire.",
-    ab_1_t:"Réponse rapide",ab_1_p:"Obtenez une estimation immédiate en ligne ou appelez-nous directement au 613-859-3343.",
-    ab_2_t:"Protection et soin",ab_2_p:"Meubles protégés, passages dégagés et travail soigné du début à la fin.",
-    ab_3_t:"Vraiment local : Ottawa & Gatineau",ab_3_p:"Intervention des deux côtés de la rivière (Hull, Aylmer, Gatineau, Ottawa, Kanata, Orléans).",
-    st_1_t:"Estimez",st_1_p:"Remplissez le formulaire, le prix s’affiche.",
-    st_2_t:"Envoyez ou appelez",st_2_p:"Un clic pour envoyer votre demande, ou appelez le 613-859-3343.",
-    st_3_t:"Confirmation",st_3_p:"Nous validons les détails et la date par téléphone ou par écrit.",
-    st_4_t:"Jour J",st_4_p:"L’équipe arrive et s’occupe de tout.",
-    est_k:"Estimation en ligne",est_h2:"Votre prix approximatif",
-    est_p:"Répondez aux questions : le prix se calcule en direct. Envoyez votre demande ou appelez-nous au 613-859-3343.",
-    lbl_sv:"Service",sv_dem:"Déménagement",sv_jun:"Débarras (junk removal)",lbl_type:"Type de projet",lbl_size:"Taille",
-    lbl_dist:"Distance",dist_0:"Même ville / moins de 15 km",dist_1:"Ottawa ⇄ Gatineau ou 15-50 km",dist_2:"Plus de 50 km (soumission sur mesure)",
-    lbl_acc:"Accès",acc_0:"Rez-de-chaussée / ascenseur",jacc_0:"Rez-de-chaussée / extérieur",acc_1:"Escaliers (1-2 étages)",acc_2:"Escaliers (3 étages et plus)",
-    chk_pack:"Ajouter l’emballage et la protection",chk_heavy:"J’ai des objets très lourds (piano, coffre-fort, etc.)",
-    chk_sort:"Tri ou démontage nécessaire sur place",chk_jheavy:"Objets très lourds ou encombrants (électroménagers, piano, etc.)",
-    lbl_name:"Nom complet *",lbl_phone:"Téléphone *",lbl_email:"Courriel (facultatif)",lbl_date:"Date souhaitée",
-    lfrom_dem:"Adresse ou quartier de départ *",lfrom_jun:"Adresse ou quartier du projet *",lbl_to:"Adresse ou quartier d’arrivée (facultatif)",lbl_det:"Précisions (facultatif)",
-    ph_email:"Pour recevoir la confirmation par écrit",ph_from:"Ex. : Plateau, Hull, Kanata…",ph_to:"Facultatif pour une première estimation",ph_det:"Étages, objets fragiles, stationnement, horaires…",
-    est_note:"* Obligatoire. Les taxes applicables peuvent s’ajouter.",
-    res_lbl:"Estimation indicative",res_truck:"Camion inclus dans un rayon de 50 km",res_conf:"Prix final confirmé par téléphone ou écrit",
-    btn_send:"Envoyer ma demande",btn_email:"Par courriel",pb_send:"Envoyer",
-    faq_k:"Questions fréquentes",faq_h2:"Toutes les réponses",
-    faq_1_q:"Comment obtenir un prix ?",faq_1_a:"Utilisez l’estimateur ci-dessus pour obtenir une fourchette immédiate, ou appelez-nous au 613-859-3343.",
-    faq_2_q:"Quand aurai-je une réponse ?",faq_2_a:"Nous sommes souvent sur le terrain. Appelez-nous au 613-859-3343 ou envoyez votre demande en ligne : nous vous rappelons ou répondons par courriel dès que possible.",
-    faq_3_q:"Quelles zones desservez-vous ?",faq_3_a:"Ottawa-Gatineau et environs (Hull, Aylmer, Kanata, Orléans). Pour une destination plus éloignée, choisissez « Plus de 50 km ».",
-    band_h2:"Prêt à déménager ou à vous débarrasser ?",band_p:"Obtenez votre prix en ligne ou appelez-nous directement au 613-859-3343.",
-    ft_rights:"Tous droits réservés. Zone : Ottawa-Gatineau",
-    ck_p:"Nous utilisons un témoin de mesure publicitaire (Google) pour savoir quelles annonces fonctionnent. Aucune information de votre formulaire n’est envoyée à Google.",
-    ck_y:"Accepter",ck_n:"Refuser",
-    dur_custom:"Longue distance : soumission personnalisée",dur_h:"Durée estimée : environ {h} h de travail",dur_jh:"Durée estimée : environ {h} h",
-    custom_price:"Sur mesure",sending:"Envoi en cours…",
-    sent_ok:"Demande envoyée ! Pour une réponse immédiate, appelez-nous au 613-859-3343.",
-    sent_err:"L’envoi a échoué. Appelez-nous directement au 613-859-3343 ou utilisez le bouton Courriel.",
-    mail_info:"Votre application de courriel s’ouvre : vérifiez puis envoyez.",
-    lg_btn:"EN"
-  },
-  en:{
-    title:"Moving & Junk Removal in Ottawa–Gatineau | SAFI-LINK",
-    desc:"SAFI-LINK: moving and junk removal in Ottawa and Gatineau. Get an online estimate or call us at 613-859-3343.",
-    nav_home:"Home",nav_services:"Services",nav_pricing:"Pricing",nav_about:"About",nav_estimate:"Estimate",
-    cta_price:"Get my price",cta_project:"Estimate my project",cta_call:"Call",cta_call_full:"Call: 613-859-3343",
-    cta_exact:"Get my exact price",cta_est_srv:"Estimate this service",cta_est_dem:"Estimate my move",cta_est_jun:"Estimate junk removal",
-    hero_k:"SAFI-LINK SERVICES · OTTAWA–GATINEAU",
-    hero_h1:"Your next move, <em>with confidence.</em>",
-    hero_p:"Moving and junk removal with simple online estimates and a crew that cares for your belongings. Estimate your project below or call us directly at 613-859-3343.",
-    tick_1:"Fast phone response",tick_2:"Ottawa • Gatineau • Hull • Aylmer • Kanata • Orleans",tick_3:"Instant online estimate",
-    truck_q:"How much truck space?",truck_min:"A few items",truck_max:"Full truck",
-    truck_note:"Junk removal: guide price by volume. Final price accounts for access.",
-    srv_h2:"What we do",srv_p:"Everything is laid out so you know what to expect across Ottawa and Gatineau.",
-    srv_res_t:"Residential moving",srv_res_p:"Apartments, condos and houses.",srv_res_1:"Loading, transport, unloading",srv_res_2:"Furniture protection",
-    srv_com_t:"Commercial moving",srv_com_p:"Offices, furniture and equipment.",srv_com_1:"Scheduling around business hours",srv_com_2:"Phased moves available",
-    srv_fur_t:"Furniture delivery",srv_fur_p:"One piece or a few bulky items.",srv_fur_1:"Online orders, Kijiji, Marketplace",srv_fur_2:"Pickup and delivery",
-    srv_jun_t:"Junk removal",srv_jun_p:"Residential and commercial hauling.",srv_jun_1:"Post-renovation or job sites",srv_jun_2:"Sorting and loading included",
-    srv_pac_t:"Packing & protection",srv_pac_p:"Protection for fragile items and furniture.",srv_pac_1:"Option added to your estimate",
-    srv_ld_t:"Long distance",srv_ld_p:"To another city or region.",srv_ld_1:"Custom quote based on route",
-    pr_h2:"Simple, clear pricing",pr_p:"Online guide prices. For a firm quote, use the estimator or call 613-859-3343.",
-    pr_rate:"$139 / hr",pr_min1:"1-hour minimum (2 movers).",pr_min3:"3-hour minimum (2 movers).",
-    pr_truck:"Truck included (50 km radius): $180 flat",pr_1to3:"Ideal for 1–3 items",pr_pop:"Most popular",
-    pr_full_t:"Full move",pr_rescom:"Residential & commercial",pr_jun:"From $120",pr_jun_p:"Based on truck volume.",
-    pr_q:"¼ truck: $250",pr_h:"½ truck: $450",pr_f:"Full truck: $850",
-    ab_k:"Local trust",ab_h2:"Why choose SAFI-LINK in Ottawa–Gatineau",
-    ab_p:"Direct service with no middleman or wasted time, built for clean work and clear answers.",
-    ab_1_t:"Fast response",ab_1_p:"Get an instant online estimate or call us directly at 613-859-3343.",
-    ab_2_t:"Care & protection",ab_2_p:"Protected furniture, clear walkways and tidy work from start to finish.",
-    ab_3_t:"Truly local: Ottawa & Gatineau",ab_3_p:"Serving both sides of the river (Hull, Aylmer, Gatineau, Ottawa, Kanata, Orleans).",
-    st_1_t:"Estimate",st_1_p:"Fill in the form and see your price.",
-    st_2_t:"Send or call",st_2_p:"One click to send, or call 613-859-3343.",
-    st_3_t:"Confirmation",st_3_p:"We confirm details and dates by phone or in writing.",
-    st_4_t:"Moving day",st_4_p:"The crew arrives and handles everything.",
-    est_k:"Online estimate",est_h2:"Your approximate price",
-    est_p:"Answer the questions for a live estimate. Send your request or call 613-859-3343.",
-    lbl_sv:"Service",sv_dem:"Moving",sv_jun:"Junk removal",lbl_type:"Project type",lbl_size:"Size",
-    lbl_dist:"Distance",dist_0:"Same city / under 15 km",dist_1:"Ottawa ⇄ Gatineau or 15–50 km",dist_2:"Over 50 km (custom quote)",
-    lbl_acc:"Access",acc_0:"Ground floor / elevator",jacc_0:"Ground floor / outdoor",acc_1:"Stairs (1–2 floors)",acc_2:"Stairs (3+ floors)",
-    chk_pack:"Add packing and protection",chk_heavy:"Very heavy items (piano, safe, etc.)",
-    chk_sort:"Sorting or dismantling needed on site",chk_jheavy:"Very heavy or bulky items (appliances, piano, etc.)",
-    lbl_name:"Full name *",lbl_phone:"Phone *",lbl_email:"Email (optional)",lbl_date:"Preferred date",
-    lfrom_dem:"Pickup address or area *",lfrom_jun:"Project address or area *",lbl_to:"Delivery address or area (optional)",lbl_det:"Details (optional)",
-    ph_email:"To receive written confirmation",ph_from:"E.g. Plateau, Hull, Kanata…",ph_to:"Optional for a first estimate",ph_det:"Floors, fragile items, parking, schedule…",
-    est_note:"* Required. Applicable taxes may apply.",
-    res_lbl:"Estimated price",res_truck:"Truck included within 50 km",res_conf:"Final price confirmed by phone or in writing",
-    btn_send:"Send my request",btn_email:"By email",pb_send:"Send",
-    faq_k:"FAQ",faq_h2:"Common questions",
-    faq_1_q:"How do I get a price?",faq_1_a:"Use the estimator above for an instant range, or call us at 613-859-3343.",
-    faq_2_q:"When will I get a reply?",faq_2_a:"We are often on site. Call 613-859-3343 or send your request online and we will call back or email as soon as possible.",
-    faq_3_q:"Which areas do you serve?",faq_3_a:"Ottawa–Gatineau and surroundings (Hull, Aylmer, Kanata, Orleans). For longer trips, pick “Over 50 km”.",
-    band_h2:"Ready to move or clear out?",band_p:"Get your price online or call us directly at 613-859-3343.",
-    ft_rights:"All rights reserved. Zone: Ottawa–Gatineau",
-    ck_p:"We use a Google advertising measurement cookie to see how ads perform. No form data is sent to Google.",
-    ck_y:"Accept",ck_n:"Decline",
-    dur_custom:"Long distance: custom quote",dur_h:"Estimated duration: about {h} hrs of work",dur_jh:"Estimated duration: about {h} hrs",
-    custom_price:"Custom quote",sending:"Sending…",
-    sent_ok:"Request sent! For an immediate reply, call us at 613-859-3343.",
-    sent_err:"Sending failed. Call us directly at 613-859-3343 or use the Email button.",
-    mail_info:"Your email app is opening: review and send.",
-    lg_btn:"FR"
-  }
+  fr:{nav_home:"Accueil",nav_services:"Services",nav_pricing:"Tarifs",nav_about:"À propos",nav_estimate:"Estimation",cta_price:"Estimer",cta_project:"Estimer mon projet",cta_call:"Appeler",cta_call_full:"Appeler : 613-859-3343",cta_exact:"Obtenir mon prix exact",cta_est_srv:"Estimer",cta_est_dem:"Estimer mon déménagement",cta_est_jun:"Estimer mon débarras",hero_k:"SAFI-LINK SERVICES · OTTAWA–GATINEAU",hero_h1:"Votre prochain déménagement, <em>en toute confiance.</em>",hero_p:"Déménagement et débarras avec estimation en ligne instantanée. Appelez-nous au 613-859-3343 pour réserver ou confirmer votre tarif.",tick_1:"Réponse directe par téléphone",tick_2:"Ottawa • Gatineau • Hull • Aylmer • Kanata • Orléans",truck_q:"Combien de camion ?",truck_min:"Quelques articles",truck_max:"Camion plein",truck_note:"Débarras : prix indicatif selon le volume.",srv_h2:"Ce que nous faisons",srv_p:"Déménagement, transport de meubles et débarras des deux côtés de la rivière.",srv_res_t:"Déménagement résidentiel",srv_res_p:"Appartement, condo ou maison.",srv_res_1:"Chargement, transport, déchargement",srv_res_2:"Protection des meubles",srv_com_t:"Déménagement commercial",srv_com_p:"Bureaux, mobilier et équipement.",srv_com_1:"Horaires flexibles",srv_com_2:"Par étapes possible",srv_fur_t:"Transport de meubles",srv_jun_t:"Débarras (junk removal)",srv_jun_p:"Enlèvement d’encombrants.",srv_jun_1:"Après rénovation ou chantier",srv_jun_2:"Tri et chargement inclus",pr_h2:"Des tarifs simples et clairs",pr_p:"Fourchettes indicatives. Appelez le 613-859-3343 pour confirmer votre disponibilité.",pr_rate:"139 $ / h",pr_min1:"Minimum 1 h (2 déménageurs).",pr_min3:"Minimum 3 h (2 déménageurs).",pr_truck:"Camion (50 km) : 180 $",pr_pop:"Le plus populaire",pr_full_t:"Déménagement complet",pr_jun:"Dès 120 $",pr_jun_p:"Selon le volume.",pr_h:"½ camion : 450 $",pr_f:"Plein : 850 $",ab_h2:"Service local Ottawa–Gatineau",ab_p:"Équipe directe, ponctuelle et soigneuse. Pas d’intermédiaire inutile.",st_1_t:"Estimez",st_1_p:"Prix calculé en direct.",st_2_t:"Appelez ou envoyez",st_2_p:"613-859-3343 ou formulaire.",st_3_t:"Confirmation",st_3_p:"Validation rapide.",st_4_t:"Jour J",st_4_p:"Prise en charge complète.",est_k:"Estimation en ligne",est_h2:"Votre prix approximatif",lbl_sv:"Service",sv_dem:"Déménagement",sv_jun:"Débarras (junk removal)",lbl_type:"Type",lbl_size:"Taille",lbl_dist:"Distance",dist_0:"Moins de 15 km",dist_1:"Ottawa ⇄ Gatineau (15–50 km)",dist_2:"Plus de 50 km (sur mesure)",lbl_acc:"Accès",acc_0:"Rez-de-chaussée / ascenseur",jacc_0:"Rez-de-chaussée / extérieur",acc_1:"Escaliers 1–2 étages",acc_2:"Escaliers 3+ étages",chk_pack:"Emballage et protection",chk_heavy:"Objets très lourds (piano, coffre-fort)",chk_sort:"Tri ou démontage sur place",chk_jheavy:"Objets très lourds",lbl_name:"Nom complet *",lbl_phone:"Téléphone *",lbl_email:"Courriel",lbl_date:"Date souhaitée",lfrom_dem:"Départ *",lfrom_jun:"Adresse du projet *",lbl_to:"Arrivée",lbl_det:"Précisions",res_lbl:"Estimation indicative",res_truck:"Camion inclus (rayon 50 km)",res_conf:"Confirmation par appel ou écrit",btn_send:"Envoyer ma demande",btn_email:"Par courriel",faq_h2:"Questions fréquentes",faq_1_q:"Comment obtenir une réponse rapide ?",faq_1_a:"Appelez directement le 613-859-3343 ou envoyez le formulaire d’estimation.",faq_2_q:"Quelles zones couvrez-vous ?",faq_2_a:"Ottawa, Gatineau, Hull, Aylmer, Kanata et Orléans.",band_h2:"Besoin d’un camion ou d’un débarras ?",band_p:"Parlez directement à notre équipe au 613-859-3343.",ft_rights:"Ottawa–Gatineau",ck_p:"Témoin de mesure Google Ads uniquement (aucune donnée de formulaire envoyée à Google).",ck_y:"Accepter",ck_n:"Refuser",custom:"Sur mesure",dur_c:"Longue distance : sur mesure",dur_h:"Durée estimée : ~{h} h",sending:"Envoi…",ok:"Envoyé. Appelez le 613-859-3343 pour toute urgence.",err:"Échec. Appelez le 613-859-3343.",mail:"Ouverture de votre messagerie…",lg:"EN",nf_h1:"Page introuvable",nf_p:"Cette page n’existe pas ou a été déplacée.",nf_home:"Retour à l’accueil"},
+  en:{nav_home:"Home",nav_services:"Services",nav_pricing:"Pricing",nav_about:"About",nav_estimate:"Estimate",cta_price:"Estimate",cta_project:"Estimate my project",cta_call:"Call",cta_call_full:"Call: 613-859-3343",cta_exact:"Get my exact price",cta_est_srv:"Estimate",cta_est_dem:"Estimate my move",cta_est_jun:"Estimate junk removal",hero_k:"SAFI-LINK SERVICES · OTTAWA–GATINEAU",hero_h1:"Your next move, <em>with confidence.</em>",hero_p:"Moving and junk removal with instant online estimates. Call 613-859-3343 to book or confirm rates.",tick_1:"Direct phone response",tick_2:"Ottawa • Gatineau • Hull • Aylmer • Kanata • Orleans",truck_q:"How much truck?",truck_min:"A few items",truck_max:"Full truck",truck_note:"Junk removal: guide price by volume.",srv_h2:"What we do",srv_p:"Moving, furniture delivery and junk removal on both sides of the river.",srv_res_t:"Residential moving",srv_res_p:"Apartments, condos and houses.",srv_res_1:"Loading, transport, unloading",srv_res_2:"Furniture protection",srv_com_t:"Commercial moving",srv_com_p:"Offices, furniture and equipment.",srv_com_1:"Flexible hours",srv_com_2:"Phased moves available",srv_fur_t:"Furniture delivery",srv_jun_t:"Junk removal",srv_jun_p:"Hauling & cleanouts.",srv_jun_1:"Post-renovation or job sites",srv_jun_2:"Sorting & loading included",pr_h2:"Simple, clear pricing",pr_p:"Guide ranges. Call 613-859-3343 to confirm availability.",pr_rate:"$139 / hr",pr_min1:"1-hr minimum (2 movers).",pr_min3:"3-hr minimum (2 movers).",pr_truck:"Truck (50 km): $180",pr_pop:"Most popular",pr_full_t:"Full move",pr_jun:"From $120",pr_jun_p:"By volume.",pr_h:"½ truck: $450",pr_f:"Full: $850",ab_h2:"Local Ottawa–Gatineau service",ab_p:"Direct, punctual, careful crew. No middlemen.",st_1_t:"Estimate",st_1_p:"Live calculation.",st_2_t:"Call or send",st_2_p:"613-859-3343 or form.",st_3_t:"Confirm",st_3_p:"Fast follow-up.",st_4_t:"Moving day",st_4_p:"Full care.",est_k:"Online estimate",est_h2:"Your approximate price",lbl_sv:"Service",sv_dem:"Moving",sv_jun:"Junk removal",lbl_type:"Type",lbl_size:"Size",lbl_dist:"Distance",dist_0:"Under 15 km",dist_1:"Ottawa ⇄ Gatineau (15–50 km)",dist_2:"Over 50 km (custom)",lbl_acc:"Access",acc_0:"Ground / elevator",jacc_0:"Ground / outdoor",acc_1:"Stairs 1–2 floors",acc_2:"Stairs 3+ floors",chk_pack:"Packing & protection",chk_heavy:"Very heavy items (piano, safe)",chk_sort:"Sorting or dismantling",chk_jheavy:"Very heavy items",lbl_name:"Full name *",lbl_phone:"Phone *",lbl_email:"Email",lbl_date:"Preferred date",lfrom_dem:"Pickup *",lfrom_jun:"Project address *",lbl_to:"Delivery",lbl_det:"Details",res_lbl:"Estimated price",res_truck:"Truck included (50 km)",res_conf:"Confirm by call or email",btn_send:"Send request",btn_email:"By email",faq_h2:"FAQ",faq_1_q:"How do I get a fast reply?",faq_1_a:"Call 613-859-3343 directly or submit the estimate form.",faq_2_q:"Which areas do you cover?",faq_2_a:"Ottawa, Gatineau, Hull, Aylmer, Kanata and Orleans.",band_h2:"Need a truck or junk removal?",band_p:"Speak directly with our team at 613-859-3343.",ft_rights:"Ottawa–Gatineau",ck_p:"Google Ads measurement cookie only (no form data sent to Google).",ck_y:"Accept",ck_n:"Decline",custom:"Custom quote",dur_c:"Long distance: custom",dur_h:"Est. time: ~{h} hrs",sending:"Sending…",ok:"Sent. Call 613-859-3343 for urgent requests.",err:"Failed. Call 613-859-3343.",mail:"Opening email app…",lg:"FR",nf_h1:"Page not found",nf_p:"This page does not exist or has been moved.",nf_home:"Back to home"}
 };
-var $=function(i){return document.getElementById(i)},lo=0,hi=0,custom=false,L="fr";
-try{var sl=localStorage.getItem("lang");if(sl==="en"||sl==="fr")L=sl}catch(e){}
-try{var qp=new URLSearchParams(location.search).get("lang");if(qp==="en"||qp==="fr"){L=qp;localStorage.setItem("lang",L)}}catch(e){}
+var $=function(i){return document.getElementById(i)},L="fr",custom=false;
+try{var s=localStorage.getItem("lang");if(s==="en"||s==="fr")L=s}catch(e){}
+try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="fr"){L=q;localStorage.setItem("lang",L)}}catch(e){}
 function tr(k){return (I18N[L]&&I18N[L][k])||I18N.fr[k]||k}
-function fh(x){return String(x).replace(".",",")}
 function fm(n){return n.toLocaleString(L==="en"?"en-CA":"fr-CA")}
-function ui(){
-  var sv=$("sv").value;
-  $("g-dem").hidden=sv!=="dem"; $("g-jun").hidden=sv!=="jun";
-  $("li-truck").hidden=sv!=="dem"; $("to-f").hidden=sv!=="dem";
-  $("lfrom").textContent=tr(sv==="dem"?"lfrom_dem":"lfrom_jun");
+function norm(p){if(!p||p==="/")return"/";p=p.replace(/index\.html$/i,"");if(!p.endsWith("/"))p+="/";return p}
+function renderRoute(raw){
+  var u=new URL(raw,location.origin),path=norm(u.pathname),sv=u.searchParams.get("sv");
+  var routes=Array.from(document.querySelectorAll("[data-route]"));
+  var match=routes.find(function(el){return el.getAttribute("data-route")===path})||document.querySelector('[data-route="/404/"]');
+  routes.forEach(function(el){el.hidden=(el!==match)});
+  document.querySelectorAll("header nav a[data-nav]").forEach(function(a){
+    var target=norm(new URL(a.getAttribute("data-nav"),location.origin).pathname);
+    if(target===path)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+  });
+  if(path==="/estimation/"&&(sv==="dem"||sv==="jun")){$("sv").value=sv;fillTypes()}
+  window.scrollTo({top:0,behavior:"instant"});
 }
-function fillTypes(){
-  var prev=$("type").value;
-  $("type").innerHTML=TYPES[$("sv").value].map(function(x){return '<option value="'+x[0]+'">'+(L==="en"?x[2]:x[1])+'</option>'}).join("");
-  if(prev && Array.from($("type").options).some(function(o){return o.value===prev}))$("type").value=prev;
-  ui(); fillSizes();
-}
-function fillSizes(){
-  var prev=+$("size").value||0,list=SIZES[$("type").value];
-  $("size").innerHTML=list.map(function(s,i){return '<option value="'+i+'">'+(L==="en"?s[1]:s[0])+'</option>'}).join("");
-  if(prev<list.length)$("size").value=String(prev);
-  calc();
-}
-function calc(){
-  var sv=$("sv").value,ty=$("type").value,s=SIZES[ty][+$("size").value]||SIZES[ty][0],base,d;
-  custom=false;
-  if(sv==="dem"){
-    var dd=+$("dist").value,a=+$("acc").value,h=Math.max(CFG.minHours[ty],s[2]);
-    custom=dd===2;
-    var lab=h*CFG.rate*(1+CFG.access[a]);
-    if($("pack").checked)lab*=1+CFG.pack;
-    base=lab+CFG.truck+CFG.dist[dd];
-    if($("heavy").checked)base+=CFG.heavy;
-    d=custom?tr("dur_custom"):tr("dur_h").replace("{h}",L==="en"?String(h):fh(h));
-  }else{
-    var ja=+$("jacc").value;
-    base=s[2]*(1+CFG.access[ja]);
-    if($("jsort").checked)base*=1+CFG.jsort;
-    if($("jheavy").checked)base+=CFG.jheavy;
-    d=tr("dur_jh").replace("{h}",L==="en"?String(s[3]):fh(s[3]));
-  }
-  lo=Math.round(base*(1-CFG.range)/10)*10;
-  hi=Math.round(base*(1+CFG.range)/10)*10;
-  var pr=custom?tr("custom_price"):(L==="en"?"$"+fm(lo)+" – $"+fm(hi):fm(lo)+" $ – "+fm(hi)+" $");
-  $("price").textContent=pr; $("hrs").textContent=d; $("pbp").textContent=pr;
-}
+function go(raw){try{history.pushState({},"",raw)}catch(e){}renderRoute(raw)}
+document.addEventListener("click",function(e){
+  var a=e.target.closest("a[data-nav]");
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  go(a.getAttribute("data-nav"));
+});
+window.addEventListener("popstate",function(){renderRoute(location.href)});
+
+function ui(){var v=$("sv").value;$("g-dem").hidden=v!=="dem";$("g-jun").hidden=v!=="jun";$("li-truck").hidden=v!=="dem";$("to-f").hidden=v!=="dem";$("lfrom").textContent=tr(v==="dem"?"lfrom_dem":"lfrom_jun")}
+function fillTypes(){var p=$("type").value;$("type").innerHTML=TYPES[$("sv").value].map(function(x){return '<option value="'+x[0]+'">'+(L==="en"?x[2]:x[1])+'</option>'}).join("");if(p&&Array.from($("type").options).some(function(o){return o.value===p}))$("type").value=p;ui();fillSizes()}
+function fillSizes(){var p=+$("size").value||0,list=SIZES[$("type").value];$("size").innerHTML=list.map(function(s,i){return '<option value="'+i+'">'+(L==="en"?s[1]:s[0])+'</option>'}).join("");if(p<list.length)$("size").value=String(p);calc()}
+function calc(){var v=$("sv").value,ty=$("type").value,s=SIZES[ty][+$("size").value]||SIZES[ty][0],base,d;custom=false;
+  if(v==="dem"){var dd=+$("dist").value,a=+$("acc").value,h=Math.max(CFG.minHours[ty],s[2]);custom=dd===2;base=h*CFG.rate*(1+CFG.access[a])*($("pack").checked?1+CFG.pack:1)+CFG.truck+CFG.dist[dd]+($("heavy").checked?CFG.heavy:0);d=custom?tr("dur_c"):tr("dur_h").replace("{h}",String(h).replace(".",L==="fr"? ",":"."))}
+  else{var ja=+$("jacc").value;base=s[2]*(1+CFG.access[ja])*($("jsort").checked?1+CFG.jsort:1)+($("jheavy").checked?CFG.jheavy:0);d=tr("dur_h").replace("{h}",String(s[3]).replace(".",L==="fr"? ",":"."))}
+  var lo=Math.round(base*(1-CFG.range)/10)*10,hi=Math.round(base*(1+CFG.range)/10)*10;
+  $("price").textContent=custom?tr("custom"):(L==="en"?"$"+fm(lo)+" – $"+fm(hi):fm(lo)+" $ – "+fm(hi)+" $");$("hrs").textContent=d}
 function applyLang(){
   document.documentElement.lang=L;
-  document.title=tr("title");
-  var md=document.querySelector('meta[name="description"]');
-  if(md)md.setAttribute("content",tr("desc"));
-  document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=tr(el.getAttribute("data-i18n"))});
-  document.querySelectorAll("[data-i18n-html]").forEach(function(el){el.innerHTML=tr(el.getAttribute("data-i18n-html"))});
-  $("sv").options[0].text=tr("sv_dem");
-  $("sv").options[1].text=tr("sv_jun");
-  $("email").placeholder=tr("ph_email");
-  $("from").placeholder=tr("ph_from");
-  $("to").placeholder=tr("ph_to");
-  $("det").placeholder=tr("ph_det");
-  $("lg").textContent=tr("lg_btn");
-  $("lg").setAttribute("aria-label",L==="fr"?"Switch to English":"Passer au français");
-  fillTypes();
-  updateTruck();
+  document.querySelectorAll("[data-i18n]").forEach(function(e){e.textContent=tr(e.getAttribute("data-i18n"))});
+  document.querySelectorAll("[data-i18n-html]").forEach(function(e){e.innerHTML=tr(e.getAttribute("data-i18n-html"))});
+  $("sv").options[0].text=tr("sv_dem");$("sv").options[1].text=tr("sv_jun");$("lg").textContent=tr("lg");
+  fillTypes();updateTruck();
 }
-function msg(){
-  var g=function(i){return $(i).value.trim()},sel=function(i){var e=$(i);return e.options[e.selectedIndex].text},yn=function(i){return $(i).checked?(L==="en"?"Yes":"Oui"):(L==="en"?"No":"Non")},sv=$("sv").value;
-  var o=[L==="en"?"Hello SAFI-LINK, I would like a quote.":"Bonjour SAFI-LINK, je souhaite une soumission.","",
-    (L==="en"?"Name":"Nom")+" : "+g("name"),
-    (L==="en"?"Phone":"Téléphone")+" : "+g("phone"),
-    (L==="en"?"Email":"Courriel")+" : "+(g("email")||(L==="en"?"Not specified":"Non précisé")),
-    "Service : "+sel("sv")+" / "+sel("type"),
-    (L==="en"?"Size":"Taille")+" : "+sel("size")];
-  if(sv==="dem")o.push((L==="en"?"Distance":"Distance")+" : "+sel("dist"),(L==="en"?"Access":"Accès")+" : "+sel("acc"),(L==="en"?"Packing":"Emballage")+" : "+yn("pack"),(L==="en"?"Heavy items":"Objets lourds")+" : "+yn("heavy"),(L==="en"?"Pickup":"Départ")+" : "+g("from"),(L==="en"?"Delivery":"Arrivée")+" : "+(g("to")||(L==="en"?"Not specified":"Non précisé")));
-  else o.push((L==="en"?"Access":"Accès")+" : "+sel("jacc"),(L==="en"?"Heavy items":"Objets lourds")+" : "+yn("jheavy"),(L==="en"?"Sorting":"Tri ou démontage")+" : "+yn("jsort"),(L==="en"?"Address":"Adresse")+" : "+g("from"));
-  o.push((L==="en"?"Date":"Date")+" : "+(g("date")||(L==="en"?"TBD":"À déterminer")),
-    (L==="en"?"Details":"Détails")+" : "+(g("det")||(L==="en"?"None":"Aucun")),
-    (L==="en"?"Estimate":"Estimation affichée")+" : "+(custom?tr("custom_price"):$("price").textContent),
-    (L==="en"?"Language":"Langue")+" : "+(L==="en"?"English":"Français"),"",
-    L==="en"?"Thank you.":"Merci."];
-  return o.join("\n");
-}
-function valid(){var f=$("f");if(!f.checkValidity()){f.reportValidity();return false}return true}
+var F=[.12,.25,.5,.75,1];
+function updateTruck(){var r=$("vol"),i=+r.value,s=JS_[i];$("fill").style.transform="scaleX("+F[i]+")";$("vp").textContent=L==="en"?"$"+fm(s[2]):fm(s[2])+" $";$("vl").textContent=L==="en"?s[1]:s[0]}
+function msg(){var g=function(i){return $(i).value.trim()},sel=function(i){var e=$(i);return e.options[e.selectedIndex].text};return ["["+L.toUpperCase()+"] SAFI-LINK","Nom : "+g("name"),"Tél : "+g("phone"),"Courriel : "+(g("email")||"-"),"Service : "+sel("sv")+" / "+sel("type"),"Taille : "+sel("size"),"Départ : "+g("from"),"Arrivée : "+(g("to")||"-"),"Date : "+(g("date")||"-"),"Précisions : "+(g("det")||"-"),"Estimation : "+$("price").textContent].join("\n")}
 function done(x,k){var e=$("ok");e.className="ok "+(k||"info");e.textContent=x}
-function loadAds(){var g=CFG.gads;if(!g.id||window.gtag)return;var e=document.createElement("script");e.async=true;e.src="https://www.googletagmanager.com/gtag/js?id="+g.id;document.head.appendChild(e);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",g.id)}
+function loadAds(){if(!CFG.gads.id||window.gtag)return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+CFG.gads.id;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",CFG.gads.id)}
 function track(){if(window.gtag&&CFG.gads.id&&CFG.gads.label)gtag("event","conversion",{send_to:CFG.gads.id+"/"+CFG.gads.label})}
 function setCk(v){try{localStorage.setItem("ck",v)}catch(e){}$("ck").hidden=true;if(v==="y")loadAds()}
 $("ck-y").onclick=function(){setCk("y")};$("ck-n").onclick=function(){setCk("n")};
 if(CFG.gads.id){var c0="";try{c0=localStorage.getItem("ck")||""}catch(e){}if(c0==="y")loadAds();else if(!c0)$("ck").hidden=false}
 $("lg").onclick=function(){L=L==="fr"?"en":"fr";try{localStorage.setItem("lang",L)}catch(e){}applyLang()};
-$("sv").addEventListener("change",fillTypes);
-$("type").addEventListener("change",fillSizes);
+$("sv").addEventListener("change",fillTypes);$("type").addEventListener("change",fillSizes);
 ["size","dist","acc","pack","heavy","jacc","jheavy","jsort"].forEach(function(i){$(i).addEventListener("change",calc)});
-$("date").min=new Date().toISOString().slice(0,10);
-$("y").textContent=new Date().getFullYear();
-$("bf").onclick=function(){
-  if(!valid())return;
-  var b=$("bf");b.disabled=true;b.textContent=tr("sending");done(tr("sending"),"info");
-  var fd=new FormData();
-  fd.append("_subject","["+L.toUpperCase()+"] Demande de soumission - "+$("name").value.trim());
-  fd.append("_captcha","false");
-  fd.append("name",$("name").value.trim());
-  fd.append("phone",$("phone").value.trim());
-  fd.append("email",$("email").value.trim());
-  fd.append("language",L);
-  fd.append("message",msg());
-  fetch(CFG.endpoint,{method:"POST",headers:{Accept:"application/json"},body:fd})
-  .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);track();done(tr("sent_ok"),"good");$("f").reset();fillTypes()})
-  .catch(function(){done(tr("sent_err"),"err")})
-  .then(function(){b.disabled=false;b.textContent=tr("btn_send")});
-};
-$("bm").onclick=function(){
-  if(!valid())return;
-  track();
-  location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent("["+L.toUpperCase()+"] Quote request - "+$("name").value.trim())+"&body="+encodeURIComponent(msg());
-  done(tr("mail_info"),"info");
-};
-if("IntersectionObserver" in window){
-  new IntersectionObserver(function(en){$("pb").hidden=!en[0].isIntersecting},{threshold:0.05}).observe($("estimation"));
-}
-var F=[.12,.25,.5,.75,1];
-function updateTruck(){
-  var r=$("vol");if(!r)return;
-  var i=+r.value,s=JS_[i];
-  $("fill").style.transform="scaleX("+F[i]+")";
-  $("vp").textContent=(L==="en"?"$"+fm(s[2]):fm(s[2])+" $");
-  $("vl").textContent=(L==="en"?s[1]:s[0]);
-}
-$("vol").addEventListener("input",updateTruck);
+$("vol").addEventListener("input",updateTruck);$("date").min=new Date().toISOString().slice(0,10);$("y").textContent=new Date().getFullYear();
+$("bf").onclick=function(){var f=$("f");if(!f.checkValidity()){f.reportValidity();return}var b=$("bf");b.disabled=true;b.textContent=tr("sending");var fd=new FormData();fd.append("_subject","SAFI-LINK - "+$("name").value.trim());fd.append("_captcha","false");fd.append("name",$("name").value.trim());fd.append("phone",$("phone").value.trim());fd.append("email",$("email").value.trim());fd.append("message",msg());fetch(CFG.endpoint,{method:"POST",headers:{Accept:"application/json"},body:fd}).then(function(r){if(!r.ok)throw 0;track();done(tr("ok"),"good");f.reset();fillTypes()}).catch(function(){done(tr("err"),"err")}).finally(function(){b.disabled=false;b.textContent=tr("btn_send")})};
+$("bm").onclick=function(){var f=$("f");if(!f.checkValidity()){f.reportValidity();return}track();location.href="mailto:"+CFG.email+"?subject="+encodeURIComponent("SAFI-LINK - "+$("name").value.trim())+"&body="+encodeURIComponent(msg());done(tr("mail"),"info")};
 applyLang();
+renderRoute(location.href);
 </script>
 </body>
 </html>
