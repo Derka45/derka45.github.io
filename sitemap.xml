@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.safi-link.ca/</loc></url>
+<url><loc>https://www.safi-link.ca/services/</loc></url>
+<url><loc>https://www.safi-link.ca/tarifs/</loc></url>
+<url><loc>https://www.safi-link.ca/a-propos/</loc></url>
+<url><loc>https://www.safi-link.ca/estimation/</loc></url>
+<url><loc>https://www.safi-link.ca/contact/</loc></url>
+<url><loc>https://www.safi-link.ca/zones/ottawa/</loc></url>
+<url><loc>https://www.safi-link.ca/zones/gatineau/</loc></url>
+<url><loc>https://www.safi-link.ca/services/demenagement-local/</loc></url>
+<url><loc>https://www.safi-link.ca/services/residentiel/</loc></url>
+<url><loc>https://www.safi-link.ca/services/commercial/</loc></url>
+<url><loc>https://www.safi-link.ca/services/emballage/</loc></url>
+<url><loc>https://www.safi-link.ca/services/main-d-oeuvre/</loc></url>
 </urlset>
-
