@@ -1,7 +1,8 @@
 name: Décompresser le site
 on:
+  workflow_dispatch:
   push:
-    paths: ["safi-link-site.zip"]
+    paths: ["*.zip"]
 permissions:
   contents: write
 jobs:
@@ -10,8 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o safi-link-site.zip
-          rm safi-link-site.zip
+          for z in *.zip; do unzip -o "$z"; rm "$z"; done
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add -A
